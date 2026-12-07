@@ -1,0 +1,20 @@
+{
+ "arm": "every2",
+ "steps": 3000,
+ "params": 38003712,
+ "H": 948,
+ "bpb": {
+  "clean": 1.4606,
+  "lose10": 1.4759,
+  "late1": 1.937,
+  "gone": 2.0364,
+  "lose10all": 1.5463
+ },
+ "against_clean": {
+  "clean": 0.0,
+  "lose10": 1.05,
+  "late1": 32.62,
+  "gone": 39.42,
+  "lose10all": 5.87
+ }
+}

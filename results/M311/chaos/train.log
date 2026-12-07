@@ -1,0 +1,8 @@
+20:44:19 == M311-chaos: links into layers [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 64 numbers, rough world {'p_drop': 0.1, 'p_late': 0.1, 'p_gone': 0.2}; 38.012M; 3000 steps
+20:50:45 step 500: train 3.2260 bits a byte, lr 5.64e-04, 0.772 s a step
+20:57:10 step 1000: train 2.2923 bits a byte, lr 4.65e-04, 0.771 s a step
+21:03:34 step 1500: train 1.9552 bits a byte, lr 3.30e-04, 0.770 s a step
+21:09:59 step 2000: train 1.8042 bits a byte, lr 1.95e-04, 0.770 s a step
+21:16:23 step 2500: train 1.7127 bits a byte, lr 9.62e-05, 0.770 s a step
+21:22:49 step 3000: train 1.6695 bits a byte, lr 6.00e-05, 0.770 s a step
+21:24:02 END chaos: clean 1.4598 (+0.00%), lose10 1.4596 (-0.01%), late1 1.4701 (+0.71%), gone 1.5474 (+6.00%), lose10all 1.4610 (+0.08%); 40 min

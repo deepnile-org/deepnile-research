@@ -1,0 +1,22 @@
+06:47:46 == M315-t8 seed 0: 8 towers of 128 (2 heads each), MLP 1076; links into layers [1, 3, 5, 7, 9, 11], 96 numbers; rough world {'p_drop': 0.05, 'p_late': 0.05, 'p_gone': 0.1} all through; 38.004M; 20000 steps of 32 x 512 bytes in 4 parts, dropout 0.1; the conditions' tower 7
+07:01:54 step 1000: train 3.0677, valid (first 0.5M) 2.3985 bits a byte, lr 5.97e-04, 0.818 s a step, card peak 4.35 GB
+07:16:02 step 2000: train 2.2485, valid (first 0.5M) 2.0157 bits a byte, lr 5.87e-04, 0.818 s a step, card peak 4.35 GB
+07:30:11 step 3000: train 1.9112, valid (first 0.5M) 1.7415 bits a byte, lr 5.71e-04, 0.818 s a step, card peak 4.35 GB
+07:44:19 step 4000: train 1.7523, valid (first 0.5M) 1.6471 bits a byte, lr 5.48e-04, 0.818 s a step, card peak 4.35 GB
+07:58:28 step 5000: train 1.6772, valid (first 0.5M) 1.5938 bits a byte, lr 5.21e-04, 0.818 s a step, card peak 4.35 GB
+08:12:36 step 6000: train 1.6219, valid (first 0.5M) 1.5530 bits a byte, lr 4.89e-04, 0.818 s a step, card peak 4.35 GB
+08:26:44 step 7000: train 1.5795, valid (first 0.5M) 1.5211 bits a byte, lr 4.53e-04, 0.818 s a step, card peak 4.35 GB
+08:40:53 step 8000: train 1.5479, valid (first 0.5M) 1.4948 bits a byte, lr 4.13e-04, 0.818 s a step, card peak 4.35 GB
+08:55:01 step 9000: train 1.5247, valid (first 0.5M) 1.4686 bits a byte, lr 3.72e-04, 0.818 s a step, card peak 4.35 GB
+09:09:09 step 10000: train 1.4974, valid (first 0.5M) 1.4469 bits a byte, lr 3.30e-04, 0.818 s a step, card peak 4.35 GB
+09:23:18 step 11000: train 1.4767, valid (first 0.5M) 1.4285 bits a byte, lr 2.88e-04, 0.818 s a step, card peak 4.35 GB
+09:37:26 step 12000: train 1.4567, valid (first 0.5M) 1.4142 bits a byte, lr 2.47e-04, 0.818 s a step, card peak 4.35 GB
+09:51:34 step 13000: train 1.4394, valid (first 0.5M) 1.3972 bits a byte, lr 2.07e-04, 0.818 s a step, card peak 4.35 GB
+10:05:43 step 14000: train 1.4234, valid (first 0.5M) 1.3824 bits a byte, lr 1.71e-04, 0.818 s a step, card peak 4.35 GB
+10:19:51 step 15000: train 1.4088, valid (first 0.5M) 1.3718 bits a byte, lr 1.39e-04, 0.818 s a step, card peak 4.35 GB
+10:34:15 step 16000: train 1.3941, valid (first 0.5M) 1.3601 bits a byte, lr 1.12e-04, 0.819 s a step, card peak 4.35 GB
+10:48:41 step 17000: train 1.3815, valid (first 0.5M) 1.3523 bits a byte, lr 8.94e-05, 0.820 s a step, card peak 4.35 GB
+11:03:20 step 18000: train 1.3724, valid (first 0.5M) 1.3430 bits a byte, lr 7.32e-05, 0.821 s a step, card peak 4.35 GB
+11:17:51 step 19000: train 1.3658, valid (first 0.5M) 1.3375 bits a byte, lr 6.33e-05, 0.822 s a step, card peak 4.35 GB
+11:32:16 step 20000: train 1.3574, valid (first 0.5M) 1.3331 bits a byte, lr 6.00e-05, 0.823 s a step, card peak 4.35 GB
+11:41:43 END t8 seed 0: valid 1.2991, test 1.2693 bits a byte; on test's first 512K (tower 7 misbehaving): clean 1.2133 (+0.00%), lose10 1.2142 (+0.07%), late1 1.2220 (+0.72%), gone 1.2510 (+3.11%), lose10all 1.2247 (+0.94%); 294 min this start

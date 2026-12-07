@@ -1,0 +1,8 @@
+23:21:38 == M313-chaoslate: links into layers [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 64 numbers, rough world {'p_drop': 0.1, 'p_late': 0.1, 'p_gone': 0.2} from step 2401; 38.012M; 3000 steps
+23:28:00 step 500: train 3.0984 bits a byte, lr 5.64e-04, rough off, 0.766 s a step
+23:34:25 step 1000: train 2.2057 bits a byte, lr 4.65e-04, rough off, 0.767 s a step
+23:40:45 step 1500: train 1.9043 bits a byte, lr 3.30e-04, rough off, 0.765 s a step
+23:47:06 step 2000: train 1.7437 bits a byte, lr 1.95e-04, rough off, 0.764 s a step
+23:53:33 step 2500: train 1.7123 bits a byte, lr 9.62e-05, rough on, 0.766 s a step
+23:59:57 step 3000: train 1.7886 bits a byte, lr 6.00e-05, rough on, 0.766 s a step
+00:01:10 END chaoslate: clean 1.4814 (+0.00%), lose10 1.4838 (+0.16%), late1 1.5563 (+5.06%), gone 1.6374 (+10.53%), lose10all 1.4926 (+0.76%); 40 min

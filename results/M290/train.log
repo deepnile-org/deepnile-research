@@ -1,0 +1,56 @@
+19:35:19 pool own-english: 2.12M tokens from 4413 answers
+19:35:20 pool own-arabic: 2.11M tokens from 4464 answers
+19:35:21 pool own-code: 1.62M tokens from 4378 answers
+19:35:21 == M290 (2 tensor-parallel towers in layers 0-23; r=128, lr=0.0001, decay=True, text=own, layout=contiguous, seed=0, full=False, split=mlp): trainable 86.6M; text 5.9M tokens; 2000 steps, ramp 1000
+19:35:28 the teacher (the original), bits a token: {'english': 2.2472, 'code': 1.0444, 'arabic': 2.7618}
+19:35:29 check: a=0, adapters zero: KL from the teacher 0.00098 (PASS)
+19:35:33 step 0, the deployable towers (a=1): {'english': 6.1446, 'code': 4.458, 'arabic': 7.465} same top word %: {'english': 30.57, 'code': 39.94, 'arabic': 22.12}
+19:36:55 step 50: a 0.050, KL 0.0239, CE 1.669 bits, 1.64 s a step, card peak 6.65 GB
+19:38:11 step 100: a 0.100, KL 0.0840, CE 2.103 bits, 1.58 s a step, card peak 6.65 GB
+19:39:27 step 150: a 0.150, KL 0.1452, CE 2.653 bits, 1.56 s a step, card peak 6.65 GB
+19:40:43 step 200: a 0.200, KL 0.1732, CE 2.154 bits, 1.55 s a step, card peak 6.65 GB
+19:41:59 step 250: a 0.250, KL 0.1512, CE 2.025 bits, 1.55 s a step, card peak 6.65 GB
+19:42:03 step 250, the deployable towers (a=1): {'english': 5.3623, 'code': 3.7227, 'arabic': 6.9026} same top word %: {'english': 39.01, 'code': 49.02, 'arabic': 27.08}
+19:43:20 step 300: a 0.300, KL 0.2335, CE 3.045 bits, 1.56 s a step, card peak 6.65 GB
+19:44:35 step 350: a 0.350, KL 0.2101, CE 2.420 bits, 1.55 s a step, card peak 6.65 GB
+19:45:51 step 400: a 0.400, KL 0.2109, CE 2.124 bits, 1.55 s a step, card peak 6.65 GB
+19:47:07 step 450: a 0.450, KL 0.2905, CE 3.075 bits, 1.54 s a step, card peak 6.65 GB
+19:48:23 step 500: a 0.500, KL 0.2894, CE 2.013 bits, 1.54 s a step, card peak 6.65 GB
+19:48:27 step 500, the deployable towers (a=1): {'english': 4.6428, 'code': 3.0675, 'arabic': 6.1061} same top word %: {'english': 47.02, 'code': 58.11, 'arabic': 32.95}
+19:49:44 step 550: a 0.550, KL 0.3106, CE 2.363 bits, 1.55 s a step, card peak 6.65 GB
+19:51:00 step 600: a 0.600, KL 0.3318, CE 2.736 bits, 1.55 s a step, card peak 6.65 GB
+19:52:16 step 650: a 0.650, KL 0.4091, CE 2.924 bits, 1.54 s a step, card peak 6.65 GB
+19:53:32 step 700: a 0.700, KL 0.3967, CE 2.721 bits, 1.54 s a step, card peak 6.65 GB
+19:54:47 step 750: a 0.750, KL 0.5261, CE 3.067 bits, 1.54 s a step, card peak 6.65 GB
+19:54:52 step 750, the deployable towers (a=1): {'english': 4.1093, 'code': 2.5901, 'arabic': 5.2316} same top word %: {'english': 53.81, 'code': 65.28, 'arabic': 42.23}
+19:56:07 step 800: a 0.800, KL 0.5161, CE 2.930 bits, 1.54 s a step, card peak 6.65 GB
+19:57:23 step 850: a 0.850, KL 0.4652, CE 2.168 bits, 1.54 s a step, card peak 6.65 GB
+19:58:39 step 900: a 0.900, KL 0.5745, CE 3.392 bits, 1.54 s a step, card peak 6.65 GB
+19:59:55 step 950: a 0.950, KL 0.5559, CE 2.850 bits, 1.54 s a step, card peak 6.65 GB
+20:01:10 step 1000: a 1.000, KL 0.5448, CE 2.745 bits, 1.54 s a step, card peak 6.65 GB
+20:01:14 step 1000, the deployable towers (a=1): {'english': 3.7503, 'code': 2.3005, 'arabic': 4.6655} same top word %: {'english': 55.96, 'code': 70.12, 'arabic': 49.35}
+20:02:31 step 1050: a 1.000, KL 0.5642, CE 3.223 bits, 1.54 s a step, card peak 6.65 GB
+20:03:47 step 1100: a 1.000, KL 0.6370, CE 3.059 bits, 1.54 s a step, card peak 6.65 GB
+20:05:03 step 1150: a 1.000, KL 0.4682, CE 2.564 bits, 1.54 s a step, card peak 6.65 GB
+20:06:19 step 1200: a 1.000, KL 0.4630, CE 2.817 bits, 1.54 s a step, card peak 6.65 GB
+20:07:35 step 1250: a 1.000, KL 0.4331, CE 2.578 bits, 1.54 s a step, card peak 6.65 GB
+20:07:39 step 1250, the deployable towers (a=1): {'english': 3.6508, 'code': 2.1912, 'arabic': 4.4637} same top word %: {'english': 58.01, 'code': 72.36, 'arabic': 51.4}
+20:08:55 step 1300: a 1.000, KL 0.6428, CE 3.033 bits, 1.54 s a step, card peak 6.65 GB
+20:10:10 step 1350: a 1.000, KL 0.5462, CE 3.053 bits, 1.54 s a step, card peak 6.65 GB
+20:11:27 step 1400: a 1.000, KL 0.5344, CE 2.631 bits, 1.54 s a step, card peak 6.65 GB
+20:12:42 step 1450: a 1.000, KL 0.4445, CE 2.584 bits, 1.54 s a step, card peak 6.65 GB
+20:13:58 step 1500: a 1.000, KL 0.6448, CE 3.179 bits, 1.54 s a step, card peak 6.65 GB
+20:14:03 step 1500, the deployable towers (a=1): {'english': 3.6137, 'code': 2.1098, 'arabic': 4.3826} same top word %: {'english': 58.69, 'code': 73.68, 'arabic': 53.61}
+20:15:19 step 1550: a 1.000, KL 0.4595, CE 2.422 bits, 1.54 s a step, card peak 6.65 GB
+20:16:35 step 1600: a 1.000, KL 0.4062, CE 2.437 bits, 1.54 s a step, card peak 6.65 GB
+20:17:50 step 1650: a 1.000, KL 0.5002, CE 3.544 bits, 1.54 s a step, card peak 6.65 GB
+20:19:06 step 1700: a 1.000, KL 0.4894, CE 2.974 bits, 1.54 s a step, card peak 6.65 GB
+20:20:21 step 1750: a 1.000, KL 0.3973, CE 2.316 bits, 1.54 s a step, card peak 6.65 GB
+20:20:26 step 1750, the deployable towers (a=1): {'english': 3.5675, 'code': 2.0768, 'arabic': 4.3208} same top word %: {'english': 59.42, 'code': 73.54, 'arabic': 54.11}
+20:21:42 step 1800: a 1.000, KL 0.4823, CE 3.454 bits, 1.54 s a step, card peak 6.65 GB
+20:22:58 step 1850: a 1.000, KL 0.4509, CE 2.877 bits, 1.54 s a step, card peak 6.65 GB
+20:24:14 step 1900: a 1.000, KL 0.4533, CE 2.464 bits, 1.54 s a step, card peak 6.65 GB
+20:25:30 step 1950: a 1.000, KL 0.4678, CE 2.600 bits, 1.54 s a step, card peak 6.65 GB
+20:26:46 step 2000: a 1.000, KL 0.5345, CE 3.165 bits, 1.54 s a step, card peak 6.65 GB
+20:26:50 step 2000, the deployable towers (a=1): {'english': 3.5599, 'code': 2.0606, 'arabic': 4.2977} same top word %: {'english': 59.72, 'code': 74.12, 'arabic': 53.81}
+20:26:50 END (51 min)

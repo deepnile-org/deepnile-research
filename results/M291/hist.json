@@ -1,0 +1,126 @@
+{
+ "teacher": {
+  "english": 2.2472,
+  "code": 1.0444,
+  "arabic": 2.7618
+ },
+ "hist": [
+  {
+   "step": 0,
+   "bits": {
+    "english": 4.9757,
+    "code": 3.7442,
+    "arabic": 6.3045
+   },
+   "same_top": {
+    "english": 43.51,
+    "code": 50.68,
+    "arabic": 30.84
+   }
+  },
+  {
+   "step": 250,
+   "bits": {
+    "english": 4.9653,
+    "code": 3.7307,
+    "arabic": 6.139
+   },
+   "same_top": {
+    "english": 43.99,
+    "code": 51.9,
+    "arabic": 33.35
+   }
+  },
+  {
+   "step": 500,
+   "bits": {
+    "english": 4.6507,
+    "code": 3.253,
+    "arabic": 5.5671
+   },
+   "same_top": {
+    "english": 46.88,
+    "code": 57.71,
+    "arabic": 38.62
+   }
+  },
+  {
+   "step": 750,
+   "bits": {
+    "english": 4.4528,
+    "code": 2.9678,
+    "arabic": 5.1959
+   },
+   "same_top": {
+    "english": 49.27,
+    "code": 62.26,
+    "arabic": 43.08
+   }
+  },
+  {
+   "step": 1000,
+   "bits": {
+    "english": 4.2678,
+    "code": 2.7567,
+    "arabic": 4.9317
+   },
+   "same_top": {
+    "english": 50.05,
+    "code": 64.89,
+    "arabic": 46.54
+   }
+  },
+  {
+   "step": 1250,
+   "bits": {
+    "english": 4.2018,
+    "code": 2.6428,
+    "arabic": 4.8061
+   },
+   "same_top": {
+    "english": 51.27,
+    "code": 66.75,
+    "arabic": 47.24
+   }
+  },
+  {
+   "step": 1500,
+   "bits": {
+    "english": 4.1477,
+    "code": 2.5648,
+    "arabic": 4.7577
+   },
+   "same_top": {
+    "english": 52.39,
+    "code": 68.46,
+    "arabic": 48.14
+   }
+  },
+  {
+   "step": 1750,
+   "bits": {
+    "english": 4.1192,
+    "code": 2.5275,
+    "arabic": 4.7093
+   },
+   "same_top": {
+    "english": 53.17,
+    "code": 68.46,
+    "arabic": 48.65
+   }
+  },
+  {
+   "step": 2000,
+   "bits": {
+    "english": 4.0965,
+    "code": 2.5155,
+    "arabic": 4.6836
+   },
+   "same_top": {
+    "english": 53.42,
+    "code": 68.51,
+    "arabic": 49.65
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "arm": "chaos",
+ "steps": 3000,
+ "params": 38011904,
+ "H": 895,
+ "bpb": {
+  "clean": 1.4598,
+  "lose10": 1.4596,
+  "late1": 1.4701,
+  "gone": 1.5474,
+  "lose10all": 1.461
+ },
+ "against_clean": {
+  "clean": 0.0,
+  "lose10": -0.01,
+  "late1": 0.71,
+  "gone": 6.0,
+  "lose10all": 0.08
+ }
+}

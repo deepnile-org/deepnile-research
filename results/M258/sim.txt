@@ -1,0 +1,57 @@
+calibrated: the whole model's compute for a step of 4 rows = 50.4 ms (upload 15 Mbit)
+check, the chain of 2 at M254's setting: 97.0 ms a step, code 38.8, English 29.3 words a second (M254: code 40.8-42.8, English 29.9-31.9)
+
+== night line, wired (one-way 5.75 ms), upload 5 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  28.7/21.7 | towers  58.1/ 43.9 | towers+hub  51.0/ 38.5
+   N= 4: chain  19.0/14.4 | towers  62.4/ 47.2 | towers+hub  53.5/ 40.4
+   N= 8: chain  11.4/ 8.6 | towers  64.1/ 48.4 | towers+hub  53.7/ 40.6
+   N=16: chain   6.3/ 4.7 | towers  64.2/ 48.5 | towers+hub  52.8/ 39.9
+== night line, wired (one-way 5.75 ms), upload 15 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  38.8/29.3 | towers  66.9/ 50.5 | towers+hub  57.8/ 43.6
+   N= 4: chain  29.0/21.9 | towers  79.3/ 59.9 | towers+hub  65.5/ 49.4
+   N= 8: chain  19.3/14.6 | towers  86.1/ 65.0 | towers+hub  68.4/ 51.7
+   N=16: chain  11.6/ 8.7 | towers  88.4/ 66.8 | towers+hub  68.2/ 51.5
+== night line, wired (one-way 5.75 ms), upload 50 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  44.2/33.4 | towers  70.6/ 53.3 | towers+hub  60.6/ 45.8
+   N= 4: chain  35.6/26.9 | towers  87.5/ 66.1 | towers+hub  71.1/ 53.7
+   N= 8: chain  25.6/19.3 | towers  97.8/ 73.8 | towers+hub  75.7/ 57.2
+   N=16: chain  16.4/12.4 | towers 101.8/ 76.9 | towers+hub  76.0/ 57.4
+== day line, Wi-Fi (one-way 10.5 ms), upload 5 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  25.3/19.1 | towers  51.2/ 38.6 | towers+hub  40.3/ 30.5
+   N= 4: chain  16.1/12.2 | towers  52.1/ 39.4 | towers+hub  39.4/ 29.7
+   N= 8: chain   9.4/ 7.1 | towers  51.0/ 38.5 | towers+hub  37.3/ 28.1
+   N=16: chain   5.1/ 3.8 | towers  49.1/ 37.1 | towers+hub  35.0/ 26.4
+== day line, Wi-Fi (one-way 10.5 ms), upload 15 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  32.8/24.8 | towers  57.8/ 43.7 | towers+hub  44.5/ 33.6
+   N= 4: chain  22.8/17.2 | towers  63.3/ 47.8 | towers+hub  45.5/ 34.4
+   N= 8: chain  14.2/10.7 | towers  64.0/ 48.3 | towers+hub  43.9/ 33.1
+   N=16: chain   8.1/ 6.1 | towers  62.0/ 46.8 | towers+hub  41.1/ 31.1
+== day line, Wi-Fi (one-way 10.5 ms), upload 50 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  36.7/27.7 | towers  60.6/ 45.8 | towers+hub  46.1/ 34.8
+   N= 4: chain  26.7/20.2 | towers  68.4/ 51.6 | towers+hub  48.1/ 36.3
+   N= 8: chain  17.3/13.1 | towers  70.3/ 53.1 | towers+hub  46.7/ 35.3
+   N=16: chain  10.2/ 7.7 | towers  68.4/ 51.7 | towers+hub  43.9/ 33.2
+== one LAN (0.5 ms), upload 5 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  32.1/24.2 | towers  65.0/ 49.1 | towers+hub  63.8/ 48.2
+   N= 4: chain  22.1/16.7 | towers  72.5/ 54.8 | towers+hub  70.8/ 53.4
+   N= 8: chain  13.6/10.3 | towers  76.8/ 58.0 | towers+hub  74.5/ 56.3
+   N=16: chain   7.7/ 5.8 | towers  78.9/ 59.6 | towers+hub  76.2/ 57.6
+== one LAN (0.5 ms), upload 15 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  45.2/34.2 | towers  76.3/ 57.6 | towers+hub  74.8/ 56.5
+   N= 4: chain  36.9/27.9 | towers  96.3/ 72.7 | towers+hub  93.4/ 70.6
+   N= 8: chain  27.0/20.4 | towers 110.4/ 83.4 | towers+hub 106.2/ 80.2
+   N=16: chain  17.6/13.3 | towers 118.8/ 89.7 | towers+hub 113.2/ 85.5
+== one LAN (0.5 ms), upload 50 Mbit: words a second, code / English
+   N= 1: chain  58.4/44.1 | towers  58.4/ 44.1 | towers+hub  58.4/ 44.1
+   N= 2: chain  52.8/39.9 | towers  81.2/ 61.3 | towers+hub  79.6/ 60.1
+   N= 4: chain  48.3/36.5 | towers 108.7/ 82.1 | towers+hub 105.3/ 79.5
+   N= 8: chain  41.2/31.1 | towers 130.5/ 98.5 | towers+hub 124.7/ 94.2
+   N=16: chain  31.8/24.0 | towers 144.4/109.0 | towers+hub 136.3/103.0

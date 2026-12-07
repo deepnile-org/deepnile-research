@@ -1,0 +1,143 @@
+{
+ "arm": "t8",
+ "seed": 1,
+ "steps": 20000,
+ "params": 38003712,
+ "N": 8,
+ "W": 128,
+ "H": 1076,
+ "micro": 4,
+ "links_into": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  11
+ ],
+ "msg": 96,
+ "rough": {
+  "p_drop": 0.05,
+  "p_late": 0.05,
+  "p_gone": 0.1
+ },
+ "bad_tower": 7,
+ "valid_bpc": 1.2977,
+ "test_bpc": 1.2686,
+ "curve": [
+  {
+   "step": 1000,
+   "train": 3.0747,
+   "valid_part": 2.419
+  },
+  {
+   "step": 2000,
+   "train": 2.2612,
+   "valid_part": 2.034
+  },
+  {
+   "step": 3000,
+   "train": 1.9393,
+   "valid_part": 1.7476
+  },
+  {
+   "step": 4000,
+   "train": 1.7562,
+   "valid_part": 1.66
+  },
+  {
+   "step": 5000,
+   "train": 1.6749,
+   "valid_part": 1.5972
+  },
+  {
+   "step": 6000,
+   "train": 1.6244,
+   "valid_part": 1.557
+  },
+  {
+   "step": 7000,
+   "train": 1.585,
+   "valid_part": 1.5218
+  },
+  {
+   "step": 8000,
+   "train": 1.5484,
+   "valid_part": 1.4932
+  },
+  {
+   "step": 9000,
+   "train": 1.5232,
+   "valid_part": 1.4695
+  },
+  {
+   "step": 10000,
+   "train": 1.4985,
+   "valid_part": 1.4483
+  },
+  {
+   "step": 11000,
+   "train": 1.4779,
+   "valid_part": 1.4281
+  },
+  {
+   "step": 12000,
+   "train": 1.456,
+   "valid_part": 1.4101
+  },
+  {
+   "step": 13000,
+   "train": 1.4392,
+   "valid_part": 1.3976
+  },
+  {
+   "step": 14000,
+   "train": 1.4253,
+   "valid_part": 1.3788
+  },
+  {
+   "step": 15000,
+   "train": 1.404,
+   "valid_part": 1.3679
+  },
+  {
+   "step": 16000,
+   "train": 1.3943,
+   "valid_part": 1.3573
+  },
+  {
+   "step": 17000,
+   "train": 1.3788,
+   "valid_part": 1.3482
+  },
+  {
+   "step": 18000,
+   "train": 1.3697,
+   "valid_part": 1.3418
+  },
+  {
+   "step": 19000,
+   "train": 1.364,
+   "valid_part": 1.3362
+  },
+  {
+   "step": 20000,
+   "train": 1.3621,
+   "valid_part": 1.3324
+  }
+ ],
+ "conds_bpb": {
+  "clean": 1.2121,
+  "lose10": 1.2126,
+  "late1": 1.2194,
+  "gone": 1.2477,
+  "lose10all": 1.2226
+ },
+ "conds_against_clean": {
+  "clean": 0.0,
+  "lose10": 0.04,
+  "late1": 0.6,
+  "gone": 2.94,
+  "lose10all": 0.87
+ }
+}

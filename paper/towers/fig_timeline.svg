@@ -1,0 +1,2167 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="194.4pt" viewBox="0 0 460.8 194.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T05:23:18.477409</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 194.4 
+L 460.8 194.4 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 115.2 161.352 
+L 451.584 161.352 
+L 451.584 5.832 
+L 115.2 5.832 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 115.2 12.624828 
+L 140.4288 12.624828 
+L 140.4288 24.065379 
+L 115.2 24.065379 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 142.268913 19.127391 
+Q 161.451344 27.282416 179.707753 35.043761 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 177.678686 32.659881 
+L 179.707753 35.043761 
+L 176.583208 35.236687 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 182.4768 30.50069 
+L 207.7056 30.50069 
+L 207.7056 41.941241 
+L 182.4768 41.941241 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 209.545713 35.438678 
+Q 228.728144 27.283653 246.984553 19.522308 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 243.860008 19.329382 
+L 246.984553 19.522308 
+L 244.955486 21.906188 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 115.2 62.677241 
+L 140.4288 62.677241 
+L 140.4288 74.117793 
+L 115.2 74.117793 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 115.2 80.553103 
+L 140.4288 80.553103 
+L 140.4288 91.993655 
+L 115.2 91.993655 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 142.268913 69.179804 
+Q 161.451344 77.334829 179.707753 85.096175 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 177.678686 82.712294 
+L 179.707753 85.096175 
+L 176.583208 85.2891 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 142.268913 85.491092 
+Q 161.451344 77.336067 179.707753 69.574722 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 176.583208 69.381796 
+L 179.707753 69.574722 
+L 177.678686 71.958602 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 115.2 112.729655 
+L 119.4048 112.729655 
+L 119.4048 124.170207 
+L 115.2 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 115.2 130.605517 
+L 119.4048 130.605517 
+L 119.4048 142.046069 
+L 115.2 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 121.244913 119.232218 
+Q 140.427344 127.387243 158.683753 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 156.654686 132.764708 
+L 158.683753 135.148588 
+L 155.559208 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 121.244913 135.543506 
+Q 140.427344 127.388481 158.683753 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 155.559208 119.43421 
+L 158.683753 119.627136 
+L 156.654686 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 161.4528 112.729655 
+L 165.6576 112.729655 
+L 165.6576 124.170207 
+L 161.4528 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 161.4528 130.605517 
+L 165.6576 130.605517 
+L 165.6576 142.046069 
+L 161.4528 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 167.497713 119.232218 
+Q 186.680144 127.387243 204.936553 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 202.907486 132.764708 
+L 204.936553 135.148588 
+L 201.812008 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 167.497713 135.543506 
+Q 186.680144 127.388481 204.936553 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 201.812008 119.43421 
+L 204.936553 119.627136 
+L 202.907486 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 207.7056 112.729655 
+L 211.9104 112.729655 
+L 211.9104 124.170207 
+L 207.7056 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 207.7056 130.605517 
+L 211.9104 130.605517 
+L 211.9104 142.046069 
+L 207.7056 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 213.750513 119.232218 
+Q 232.932944 127.387243 251.189353 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 249.160286 132.764708 
+L 251.189353 135.148588 
+L 248.064808 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 213.750513 135.543506 
+Q 232.932944 127.388481 251.189353 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 248.064808 119.43421 
+L 251.189353 119.627136 
+L 249.160286 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 253.9584 112.729655 
+L 258.1632 112.729655 
+L 258.1632 124.170207 
+L 253.9584 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 253.9584 130.605517 
+L 258.1632 130.605517 
+L 258.1632 142.046069 
+L 253.9584 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 260.003313 119.232218 
+Q 279.185744 127.387243 297.442153 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 295.413086 132.764708 
+L 297.442153 135.148588 
+L 294.317608 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 260.003313 135.543506 
+Q 279.185744 127.388481 297.442153 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 294.317608 119.43421 
+L 297.442153 119.627136 
+L 295.413086 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 300.2112 112.729655 
+L 304.416 112.729655 
+L 304.416 124.170207 
+L 300.2112 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 300.2112 130.605517 
+L 304.416 130.605517 
+L 304.416 142.046069 
+L 300.2112 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 306.256113 119.232218 
+Q 325.438544 127.387243 343.694953 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 341.665886 132.764708 
+L 343.694953 135.148588 
+L 340.570408 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 306.256113 135.543506 
+Q 325.438544 127.388481 343.694953 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 340.570408 119.43421 
+L 343.694953 119.627136 
+L 341.665886 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 346.464 112.729655 
+L 350.6688 112.729655 
+L 350.6688 124.170207 
+L 346.464 124.170207 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 346.464 130.605517 
+L 350.6688 130.605517 
+L 350.6688 142.046069 
+L 346.464 142.046069 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 352.508913 119.232218 
+Q 371.691344 127.387243 389.947753 135.148588 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 387.918686 132.764708 
+L 389.947753 135.148588 
+L 386.823208 135.341514 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 352.508913 135.543506 
+Q 371.691344 127.388481 389.947753 119.627136 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 386.823208 119.43421 
+L 389.947753 119.627136 
+L 387.918686 122.011016 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 338.0544 28.176828 
+L 348.14592 28.176828 
+L 348.14592 37.114759 
+L 338.0544 37.114759 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 340.050038 49.627862 
+Q 343.099829 49.627862 345.14339 49.627862 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 342.34339 48.227862 
+L 345.14339 49.627862 
+L 342.34339 51.027862 
+z
+" clip-path="url(#p91f12e2a3f)" style="fill: #eb6834; stroke: #eb6834; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m255ae3a79d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m255ae3a79d" x="115.2" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0 -->
+      <g transform="translate(112.708125 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-30" d="M 1738 -50 
+Q 1063 -50 733 481 
+Q 403 1013 403 2094 
+Q 403 2669 504 3087 
+Q 606 3506 789 3779 
+Q 972 4053 1228 4184 
+Q 1484 4316 1788 4316 
+Q 2472 4316 2806 3787 
+Q 3141 3259 3141 2191 
+Q 3141 1084 2783 517 
+Q 2425 -50 1738 -50 
+z
+M 1013 2188 
+Q 1013 1169 1202 692 
+Q 1391 216 1788 216 
+Q 2166 216 2348 664 
+Q 2531 1113 2531 2053 
+Q 2531 2772 2437 3217 
+Q 2344 3663 2176 3856 
+Q 2009 4050 1772 4050 
+Q 1556 4050 1411 3922 
+Q 1266 3794 1177 3553 
+Q 1088 3313 1050 2967 
+Q 1013 2622 1013 2188 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-30"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="157.248" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 5 -->
+      <g transform="translate(154.756125 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-35" d="M 469 172 
+L 469 834 
+L 847 834 
+Q 941 516 1130 366 
+Q 1319 216 1619 216 
+Q 2034 216 2246 466 
+Q 2459 716 2459 1213 
+Q 2459 1544 2346 1761 
+Q 2234 1978 2043 2075 
+Q 1853 2172 1600 2172 
+Q 1388 2172 1234 2145 
+Q 1081 2119 906 2063 
+L 656 2209 
+L 656 4266 
+L 2378 4266 
+Q 2484 4266 2531 4283 
+Q 2578 4300 2606 4336 
+Q 2634 4372 2672 4472 
+L 2916 4472 
+L 2869 3747 
+L 1072 3747 
+L 1072 2375 
+Q 1234 2444 1425 2478 
+Q 1616 2513 1806 2513 
+Q 2178 2513 2465 2361 
+Q 2753 2209 2909 1929 
+Q 3066 1650 3066 1281 
+Q 3066 863 2891 563 
+Q 2716 263 2384 106 
+Q 2053 -50 1600 -50 
+Q 1059 -50 469 172 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-35"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="199.296" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 10 -->
+      <g transform="translate(194.31225 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-31" d="M 2172 816 
+Q 2172 634 2192 542 
+Q 2213 450 2264 392 
+Q 2316 334 2412 301 
+Q 2509 269 2656 251 
+Q 2803 234 3044 228 
+L 3044 0 
+L 734 0 
+L 734 228 
+Q 1081 244 1229 270 
+Q 1378 297 1456 350 
+Q 1534 403 1570 500 
+Q 1606 597 1606 816 
+L 1606 3350 
+Q 1606 3475 1562 3533 
+Q 1519 3591 1434 3591 
+Q 1334 3591 1150 3487 
+Q 966 3384 694 3203 
+L 556 3444 
+L 2019 4316 
+L 2191 4316 
+Q 2172 4016 2172 3484 
+L 2172 816 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-31"/>
+       <use xlink:href="#Cambria-30" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="241.344" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 15 -->
+      <g transform="translate(236.36025 174.64075) scale(0.09 -0.09)">
+       <use xlink:href="#Cambria-31"/>
+       <use xlink:href="#Cambria-35" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="283.392" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 20 -->
+      <g transform="translate(278.40825 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-32" d="M 2194 500 
+Q 2347 500 2440 519 
+Q 2534 538 2590 581 
+Q 2647 625 2680 695 
+Q 2713 766 2763 913 
+L 3028 913 
+L 2975 0 
+L 403 0 
+L 403 150 
+Q 538 478 766 822 
+Q 994 1166 1413 1631 
+Q 1775 2031 1934 2238 
+Q 2109 2463 2195 2627 
+Q 2281 2791 2318 2936 
+Q 2356 3081 2356 3228 
+Q 2356 3463 2281 3642 
+Q 2206 3822 2051 3925 
+Q 1897 4028 1663 4028 
+Q 1078 4028 875 3378 
+L 497 3378 
+L 497 3978 
+Q 875 4156 1204 4236 
+Q 1534 4316 1797 4316 
+Q 2378 4316 2675 4061 
+Q 2972 3806 2972 3322 
+Q 2972 3156 2939 3017 
+Q 2906 2878 2836 2742 
+Q 2766 2606 2647 2450 
+Q 2528 2294 2384 2133 
+Q 2241 1972 1888 1597 
+Q 1294 969 1016 500 
+L 2194 500 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-32"/>
+       <use xlink:href="#Cambria-30" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="325.44" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 25 -->
+      <g transform="translate(320.45625 174.64075) scale(0.09 -0.09)">
+       <use xlink:href="#Cambria-32"/>
+       <use xlink:href="#Cambria-35" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="367.488" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 30 -->
+      <g transform="translate(362.50425 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-33" d="M 497 3381 
+L 497 3975 
+Q 859 4147 1175 4231 
+Q 1491 4316 1784 4316 
+Q 2138 4316 2403 4206 
+Q 2669 4097 2809 3892 
+Q 2950 3688 2950 3403 
+Q 2950 3138 2844 2936 
+Q 2738 2734 2545 2584 
+Q 2353 2434 2047 2291 
+L 2047 2263 
+Q 2238 2228 2414 2145 
+Q 2591 2063 2728 1931 
+Q 2866 1800 2948 1617 
+Q 3031 1434 3031 1200 
+Q 3031 838 2873 556 
+Q 2716 275 2391 112 
+Q 2066 -50 1600 -50 
+Q 1331 -50 1020 11 
+Q 709 72 450 172 
+L 450 834 
+L 825 834 
+Q 934 509 1114 362 
+Q 1294 216 1603 216 
+Q 2009 216 2217 437 
+Q 2425 659 2425 1094 
+Q 2425 1550 2150 1790 
+Q 1875 2031 1344 2031 
+L 1063 2031 
+L 1063 2306 
+Q 1484 2331 1773 2468 
+Q 2063 2606 2203 2822 
+Q 2344 3038 2344 3306 
+Q 2344 3653 2159 3840 
+Q 1975 4028 1622 4028 
+Q 1328 4028 1143 3868 
+Q 959 3709 872 3381 
+L 497 3381 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-33"/>
+       <use xlink:href="#Cambria-30" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="409.536" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 35 -->
+      <g transform="translate(404.55225 174.64075) scale(0.09 -0.09)">
+       <use xlink:href="#Cambria-33"/>
+       <use xlink:href="#Cambria-35" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m255ae3a79d" x="451.584" y="161.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 40 -->
+      <g transform="translate(446.60025 174.64075) scale(0.09 -0.09)">
+       <defs>
+        <path id="Cambria-34" d="M 1613 153 
+Q 1806 203 1872 264 
+Q 1938 325 1958 437 
+Q 1978 550 1978 781 
+L 1978 1294 
+L 241 1294 
+L 241 1528 
+L 2069 4288 
+L 2516 4288 
+L 2516 1597 
+L 2581 1597 
+Q 2763 1597 2841 1623 
+Q 2919 1650 2970 1717 
+Q 3022 1784 3066 1938 
+L 3303 1938 
+L 3266 1294 
+L 2516 1294 
+L 2516 781 
+Q 2516 572 2530 475 
+Q 2544 378 2576 322 
+Q 2609 266 2673 228 
+Q 2738 191 2881 153 
+L 2881 0 
+L 1613 0 
+L 1613 153 
+z
+M 756 1597 
+L 1978 1597 
+L 1978 2375 
+Q 1978 2669 1987 3033 
+Q 1997 3397 2009 3581 
+L 1978 3581 
+L 756 1641 
+L 756 1597 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-34"/>
+       <use xlink:href="#Cambria-30" transform="translate(55.371094 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_10">
+     <!-- time within one token (ms) -->
+     <g transform="translate(231.026766 186.836375) scale(0.09 -0.09)">
+      <defs>
+       <path id="Cambria-74" d="M 116 2831 
+Q 272 2856 369 2918 
+Q 466 2981 520 3079 
+Q 575 3178 606 3326 
+Q 638 3475 672 3759 
+L 1116 3759 
+L 1116 2988 
+L 2125 2988 
+L 2125 2672 
+L 1116 2672 
+L 1116 1281 
+Q 1116 978 1141 798 
+Q 1166 619 1234 517 
+Q 1303 416 1390 372 
+Q 1478 328 1616 328 
+Q 1741 328 1850 379 
+Q 1959 431 2066 528 
+L 2206 359 
+Q 1984 144 1786 47 
+Q 1588 -50 1375 -50 
+Q 972 -50 775 189 
+Q 578 428 578 938 
+L 578 2672 
+L 116 2672 
+L 116 2831 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-69" d="M 1197 4213 
+L 1197 3606 
+L 622 3606 
+L 622 4213 
+L 1197 4213 
+z
+M 303 153 
+Q 425 191 476 219 
+Q 528 247 564 297 
+Q 600 347 620 450 
+Q 641 553 641 772 
+L 641 2134 
+Q 641 2334 634 2456 
+Q 628 2578 590 2651 
+Q 553 2725 476 2761 
+Q 400 2797 259 2822 
+L 259 2988 
+L 988 3016 
+L 1178 3016 
+L 1178 781 
+Q 1178 513 1203 408 
+Q 1228 303 1298 248 
+Q 1369 194 1528 153 
+L 1528 0 
+L 303 0 
+L 303 153 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-6d" d="M 1147 2506 
+L 1191 2494 
+Q 1378 2681 1498 2776 
+Q 1619 2872 1731 2930 
+Q 1844 2988 1942 3013 
+Q 2041 3038 2144 3038 
+Q 2456 3038 2653 2894 
+Q 2850 2750 2925 2453 
+Q 3159 2691 3304 2803 
+Q 3450 2916 3601 2977 
+Q 3753 3038 3928 3038 
+Q 4138 3038 4289 2977 
+Q 4441 2916 4545 2789 
+Q 4650 2663 4698 2472 
+Q 4747 2281 4747 1959 
+L 4747 781 
+Q 4747 544 4762 453 
+Q 4778 363 4808 313 
+Q 4838 263 4897 227 
+Q 4956 191 5097 153 
+L 5097 0 
+L 3869 0 
+L 3869 153 
+Q 3991 191 4044 219 
+Q 4097 247 4133 297 
+Q 4169 347 4189 451 
+Q 4209 556 4209 769 
+L 4209 1588 
+Q 4209 1853 4195 2026 
+Q 4181 2200 4151 2303 
+Q 4122 2406 4080 2465 
+Q 4038 2525 3984 2569 
+Q 3931 2613 3859 2638 
+Q 3788 2663 3669 2663 
+Q 3544 2663 3436 2613 
+Q 3328 2563 3201 2444 
+Q 3075 2325 3019 2204 
+Q 2963 2084 2963 1922 
+L 2963 781 
+Q 2963 544 2978 453 
+Q 2994 363 3023 313 
+Q 3053 263 3112 227 
+Q 3172 191 3313 153 
+L 3313 0 
+L 2084 0 
+L 2084 153 
+Q 2206 191 2259 219 
+Q 2313 247 2348 297 
+Q 2384 347 2404 451 
+Q 2425 556 2425 769 
+L 2425 1588 
+Q 2425 1866 2409 2041 
+Q 2394 2216 2361 2322 
+Q 2328 2428 2276 2493 
+Q 2225 2559 2172 2593 
+Q 2119 2628 2047 2645 
+Q 1975 2663 1884 2663 
+Q 1756 2663 1643 2605 
+Q 1531 2547 1414 2437 
+Q 1297 2328 1237 2209 
+Q 1178 2091 1178 1953 
+L 1178 781 
+Q 1178 603 1187 509 
+Q 1197 416 1217 362 
+Q 1238 309 1269 276 
+Q 1300 244 1358 214 
+Q 1416 184 1531 153 
+L 1531 0 
+L 306 0 
+L 306 153 
+Q 425 191 476 219 
+Q 528 247 565 297 
+Q 603 347 622 450 
+Q 641 553 641 772 
+L 641 2134 
+Q 641 2334 634 2456 
+Q 628 2578 590 2651 
+Q 553 2725 476 2761 
+Q 400 2797 259 2822 
+L 259 2988 
+L 991 3016 
+L 1181 3016 
+L 1147 2506 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-65" d="M 2800 531 
+Q 2600 322 2433 203 
+Q 2266 84 2066 17 
+Q 1866 -50 1625 -50 
+Q 981 -50 653 336 
+Q 325 722 325 1475 
+Q 325 1941 492 2297 
+Q 659 2653 968 2847 
+Q 1278 3041 1681 3041 
+Q 1997 3041 2219 2941 
+Q 2441 2841 2573 2667 
+Q 2706 2494 2779 2230 
+Q 2853 1966 2863 1541 
+L 894 1541 
+L 894 1484 
+Q 894 1116 976 864 
+Q 1059 613 1248 470 
+Q 1438 328 1741 328 
+Q 1997 328 2201 423 
+Q 2406 519 2609 734 
+L 2800 531 
+z
+M 2275 1800 
+Q 2256 2138 2190 2352 
+Q 2125 2566 1994 2680 
+Q 1863 2794 1650 2794 
+Q 1328 2794 1136 2536 
+Q 944 2278 909 1800 
+L 2275 1800 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-20" transform="scale(0.015625)"/>
+       <path id="Cambria-77" d="M 2494 2334 
+L 1675 -16 
+L 1241 -16 
+L 491 2303 
+Q 419 2528 370 2620 
+Q 322 2713 267 2758 
+Q 213 2803 91 2834 
+L 91 2988 
+L 1325 2988 
+L 1325 2834 
+Q 1144 2797 1080 2736 
+Q 1016 2675 1016 2553 
+Q 1016 2469 1034 2376 
+Q 1053 2284 1091 2163 
+L 1581 569 
+L 2384 2988 
+L 2825 2988 
+L 3506 569 
+L 4056 2097 
+Q 4100 2216 4128 2323 
+Q 4156 2431 4156 2525 
+Q 4156 2656 4086 2728 
+Q 4016 2800 3847 2834 
+L 3847 2988 
+L 4938 2988 
+L 4938 2834 
+Q 4850 2813 4806 2789 
+Q 4763 2766 4720 2720 
+Q 4678 2675 4626 2579 
+Q 4575 2484 4497 2284 
+L 3594 -16 
+L 3172 -16 
+L 2494 2334 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-68" d="M 1141 2497 
+L 1153 2494 
+Q 1397 2741 1539 2839 
+Q 1681 2938 1820 2988 
+Q 1959 3038 2119 3038 
+Q 2291 3038 2425 2997 
+Q 2559 2956 2661 2873 
+Q 2763 2791 2827 2670 
+Q 2891 2550 2922 2383 
+Q 2953 2216 2953 1959 
+L 2953 781 
+Q 2953 509 2976 411 
+Q 3000 313 3061 258 
+Q 3122 203 3306 153 
+L 3306 0 
+L 2075 0 
+L 2075 153 
+Q 2197 191 2250 219 
+Q 2303 247 2339 297 
+Q 2375 347 2395 451 
+Q 2416 556 2416 769 
+L 2416 1588 
+Q 2416 2003 2373 2223 
+Q 2331 2444 2207 2553 
+Q 2084 2663 1863 2663 
+Q 1738 2663 1638 2619 
+Q 1538 2575 1406 2462 
+Q 1275 2350 1208 2231 
+Q 1141 2113 1141 1978 
+L 1141 781 
+Q 1141 569 1152 478 
+Q 1163 388 1194 327 
+Q 1225 266 1289 227 
+Q 1353 188 1488 153 
+L 1488 0 
+L 250 0 
+L 250 153 
+Q 388 191 447 225 
+Q 506 259 539 312 
+Q 572 366 587 466 
+Q 603 566 603 781 
+L 603 3397 
+Q 603 3697 598 3815 
+Q 594 3934 573 4017 
+Q 553 4100 517 4147 
+Q 481 4194 420 4222 
+Q 359 4250 200 4278 
+L 200 4441 
+L 953 4472 
+L 1141 4472 
+L 1141 2497 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-6e" d="M 3347 0 
+L 2116 0 
+L 2116 153 
+Q 2238 191 2291 219 
+Q 2344 247 2380 297 
+Q 2416 347 2436 451 
+Q 2456 556 2456 769 
+L 2456 1588 
+Q 2456 1806 2443 1984 
+Q 2431 2163 2401 2277 
+Q 2372 2391 2330 2455 
+Q 2288 2519 2230 2564 
+Q 2172 2609 2097 2636 
+Q 2022 2663 1900 2663 
+Q 1778 2663 1668 2614 
+Q 1559 2566 1428 2447 
+Q 1297 2328 1237 2212 
+Q 1178 2097 1178 1947 
+L 1178 781 
+Q 1178 513 1203 408 
+Q 1228 303 1298 248 
+Q 1369 194 1528 153 
+L 1528 0 
+L 303 0 
+L 303 153 
+Q 425 191 476 219 
+Q 528 247 564 297 
+Q 600 347 620 450 
+Q 641 553 641 772 
+L 641 2134 
+Q 641 2334 634 2456 
+Q 628 2578 590 2651 
+Q 553 2725 476 2761 
+Q 400 2797 259 2822 
+L 259 2988 
+L 991 3016 
+L 1181 3016 
+L 1147 2506 
+L 1191 2494 
+Q 1422 2728 1564 2828 
+Q 1706 2928 1851 2983 
+Q 1997 3038 2159 3038 
+Q 2328 3038 2461 2998 
+Q 2594 2959 2695 2878 
+Q 2797 2797 2862 2676 
+Q 2928 2556 2961 2387 
+Q 2994 2219 2994 1959 
+L 2994 781 
+Q 2994 566 3006 469 
+Q 3019 372 3050 319 
+Q 3081 266 3140 230 
+Q 3200 194 3347 153 
+L 3347 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-6f" d="M 1663 -50 
+Q 1013 -50 670 333 
+Q 328 716 328 1466 
+Q 328 1981 508 2337 
+Q 688 2694 1000 2867 
+Q 1313 3041 1713 3041 
+Q 2381 3041 2725 2652 
+Q 3069 2263 3069 1534 
+Q 3069 1016 2897 659 
+Q 2725 303 2409 126 
+Q 2094 -50 1663 -50 
+z
+M 919 1531 
+Q 919 888 1123 542 
+Q 1328 197 1709 197 
+Q 1919 197 2066 298 
+Q 2213 400 2305 572 
+Q 2397 744 2437 970 
+Q 2478 1197 2478 1444 
+Q 2478 1903 2376 2206 
+Q 2275 2509 2100 2651 
+Q 1925 2794 1700 2794 
+Q 1322 2794 1120 2466 
+Q 919 2138 919 1531 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-6b" d="M 1138 1741 
+L 1238 1741 
+Q 1341 1741 1406 1763 
+Q 1484 1791 1578 1858 
+Q 1672 1925 1844 2084 
+Q 1988 2219 2061 2312 
+Q 2134 2406 2163 2484 
+Q 2188 2550 2188 2616 
+Q 2188 2709 2130 2762 
+Q 2072 2816 1941 2834 
+L 1941 2988 
+L 3288 2988 
+L 3288 2834 
+Q 3144 2806 2981 2706 
+Q 2819 2606 2647 2444 
+L 1928 1763 
+L 2828 588 
+Q 2984 381 3111 282 
+Q 3238 184 3388 153 
+L 3388 0 
+L 2188 0 
+L 2188 153 
+Q 2269 163 2308 189 
+Q 2347 216 2347 278 
+Q 2347 325 2330 370 
+Q 2313 416 2259 494 
+Q 2206 572 2066 766 
+L 1694 1266 
+Q 1588 1406 1542 1450 
+Q 1497 1494 1447 1512 
+Q 1397 1531 1313 1531 
+L 1138 1531 
+L 1138 781 
+Q 1138 513 1163 408 
+Q 1188 303 1258 248 
+Q 1328 194 1488 153 
+L 1488 0 
+L 247 0 
+L 247 153 
+Q 403 194 464 237 
+Q 525 281 551 342 
+Q 578 403 589 508 
+Q 600 613 600 781 
+L 600 3397 
+Q 600 3697 595 3815 
+Q 591 3934 570 4017 
+Q 550 4100 514 4147 
+Q 478 4194 417 4222 
+Q 356 4250 197 4278 
+L 197 4441 
+L 950 4472 
+L 1138 4472 
+L 1138 1741 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-28" d="M 2309 -1359 
+Q 1778 -1359 1442 -1200 
+Q 1106 -1041 918 -714 
+Q 731 -388 647 134 
+Q 563 656 563 1550 
+Q 563 2438 645 2964 
+Q 728 3491 915 3822 
+Q 1103 4153 1440 4318 
+Q 1778 4484 2309 4484 
+L 2309 4228 
+Q 2091 4228 1922 4191 
+Q 1731 4147 1597 4022 
+Q 1447 3884 1353 3638 
+Q 1244 3350 1191 2875 
+Q 1134 2372 1134 1575 
+Q 1134 872 1181 379 
+Q 1228 -113 1338 -425 
+Q 1425 -688 1556 -834 
+Q 1672 -963 1831 -1028 
+Q 2016 -1103 2309 -1103 
+L 2309 -1359 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-73" d="M 2397 2303 
+L 2097 2303 
+Q 2028 2491 1934 2598 
+Q 1841 2706 1722 2750 
+Q 1603 2794 1431 2794 
+Q 1181 2794 1032 2676 
+Q 884 2559 884 2356 
+Q 884 2213 943 2119 
+Q 1003 2025 1128 1944 
+Q 1253 1863 1569 1728 
+Q 1888 1591 2061 1475 
+Q 2234 1359 2332 1206 
+Q 2431 1053 2431 841 
+Q 2431 594 2347 425 
+Q 2263 256 2109 150 
+Q 1956 44 1745 -3 
+Q 1534 -50 1284 -50 
+Q 1022 -50 775 -11 
+Q 528 28 294 91 
+L 294 744 
+L 600 744 
+Q 684 456 850 326 
+Q 1016 197 1306 197 
+Q 1419 197 1526 220 
+Q 1634 244 1718 298 
+Q 1803 353 1853 447 
+Q 1903 541 1903 681 
+Q 1903 841 1840 941 
+Q 1778 1041 1647 1123 
+Q 1516 1206 1184 1347 
+Q 900 1466 728 1578 
+Q 556 1691 457 1844 
+Q 359 1997 359 2206 
+Q 359 2463 498 2652 
+Q 638 2841 900 2941 
+Q 1163 3041 1516 3041 
+Q 1722 3041 1914 3020 
+Q 2106 3000 2397 2941 
+L 2397 2303 
+z
+" transform="scale(0.015625)"/>
+       <path id="Cambria-29" d="M 134 4484 
+Q 666 4484 1002 4325 
+Q 1338 4166 1525 3839 
+Q 1713 3513 1797 2991 
+Q 1881 2469 1881 1575 
+Q 1881 688 1798 161 
+Q 1716 -366 1528 -697 
+Q 1341 -1028 1003 -1193 
+Q 666 -1359 134 -1359 
+L 134 -1103 
+Q 353 -1103 522 -1066 
+Q 713 -1022 847 -897 
+Q 997 -759 1091 -513 
+Q 1200 -225 1253 250 
+Q 1309 753 1309 1550 
+Q 1309 2253 1262 2745 
+Q 1216 3238 1106 3550 
+Q 1019 3813 888 3959 
+Q 772 4088 613 4153 
+Q 428 4228 134 4228 
+L 134 4484 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Cambria-74"/>
+      <use xlink:href="#Cambria-69" transform="translate(33.837891 0)"/>
+      <use xlink:href="#Cambria-6d" transform="translate(61.621094 0)"/>
+      <use xlink:href="#Cambria-65" transform="translate(144.824219 0)"/>
+      <use xlink:href="#Cambria-20" transform="translate(193.603516 0)"/>
+      <use xlink:href="#Cambria-77" transform="translate(215.625 0)"/>
+      <use xlink:href="#Cambria-69" transform="translate(293.066406 0)"/>
+      <use xlink:href="#Cambria-74" transform="translate(320.849609 0)"/>
+      <use xlink:href="#Cambria-68" transform="translate(354.6875 0)"/>
+      <use xlink:href="#Cambria-69" transform="translate(409.863281 0)"/>
+      <use xlink:href="#Cambria-6e" transform="translate(437.646484 0)"/>
+      <use xlink:href="#Cambria-20" transform="translate(493.457031 0)"/>
+      <use xlink:href="#Cambria-6f" transform="translate(515.478516 0)"/>
+      <use xlink:href="#Cambria-6e" transform="translate(568.554688 0)"/>
+      <use xlink:href="#Cambria-65" transform="translate(624.365234 0)"/>
+      <use xlink:href="#Cambria-20" transform="translate(673.144531 0)"/>
+      <use xlink:href="#Cambria-74" transform="translate(695.166016 0)"/>
+      <use xlink:href="#Cambria-6f" transform="translate(729.003906 0)"/>
+      <use xlink:href="#Cambria-6b" transform="translate(782.080078 0)"/>
+      <use xlink:href="#Cambria-65" transform="translate(834.521484 0)"/>
+      <use xlink:href="#Cambria-6e" transform="translate(883.300781 0)"/>
+      <use xlink:href="#Cambria-20" transform="translate(939.111328 0)"/>
+      <use xlink:href="#Cambria-28" transform="translate(961.132812 0)"/>
+      <use xlink:href="#Cambria-6d" transform="translate(999.316406 0)"/>
+      <use xlink:href="#Cambria-73" transform="translate(1082.519531 0)"/>
+      <use xlink:href="#Cambria-29" transform="translate(1125.488281 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <!-- A -->
+      <g transform="translate(106.715 21.140103) scale(0.08 -0.08)">
+       <defs>
+        <path id="Cambria-41" d="M 2488 0 
+L 2488 153 
+Q 2644 184 2720 221 
+Q 2797 259 2834 326 
+Q 2872 394 2872 506 
+Q 2872 613 2847 736 
+Q 2822 859 2775 1013 
+L 2659 1416 
+L 1203 1416 
+L 1097 1109 
+Q 1016 878 991 759 
+Q 966 641 966 544 
+Q 966 356 1061 268 
+Q 1156 181 1353 153 
+L 1353 0 
+L 19 0 
+L 19 153 
+Q 194 181 323 356 
+Q 453 531 575 856 
+L 1878 4316 
+L 2372 4316 
+L 3434 831 
+Q 3509 588 3567 459 
+Q 3625 331 3706 259 
+Q 3788 188 3928 153 
+L 3928 0 
+L 2488 0 
+z
+M 1288 1688 
+L 2594 1688 
+L 2000 3703 
+L 1288 1688 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-41"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <!-- B -->
+      <g transform="translate(106.80875 39.015966) scale(0.08 -0.08)">
+       <defs>
+        <path id="Cambria-42" d="M 378 0 
+L 378 153 
+Q 572 203 637 264 
+Q 703 325 723 437 
+Q 744 550 744 781 
+L 744 3484 
+Q 744 3700 728 3798 
+Q 713 3897 677 3951 
+Q 641 4006 581 4039 
+Q 522 4072 378 4113 
+L 378 4266 
+L 2088 4266 
+Q 2584 4266 2886 4159 
+Q 3188 4053 3334 3845 
+Q 3481 3638 3481 3309 
+Q 3481 3038 3376 2838 
+Q 3272 2638 3103 2506 
+Q 2934 2375 2669 2263 
+L 2669 2234 
+Q 3094 2106 3312 1839 
+Q 3531 1572 3531 1203 
+Q 3531 778 3342 509 
+Q 3153 241 2812 120 
+Q 2472 0 1988 0 
+L 378 0 
+z
+M 1875 2353 
+Q 2350 2353 2601 2583 
+Q 2853 2813 2853 3250 
+Q 2853 3466 2783 3608 
+Q 2713 3750 2589 3834 
+Q 2466 3919 2297 3955 
+Q 2128 3991 1931 3991 
+Q 1813 3991 1619 3984 
+Q 1425 3978 1328 3972 
+L 1328 2353 
+L 1875 2353 
+z
+M 1328 297 
+Q 1556 275 1838 275 
+Q 2247 275 2473 378 
+Q 2700 481 2801 682 
+Q 2903 884 2903 1188 
+Q 2903 1491 2792 1687 
+Q 2681 1884 2450 1981 
+Q 2219 2078 1813 2078 
+L 1328 2078 
+L 1328 297 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Cambria-42"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <!-- A -->
+      <g transform="translate(106.715 71.192517) scale(0.08 -0.08)">
+       <use xlink:href="#Cambria-41"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <!-- B -->
+      <g transform="translate(106.80875 89.068379) scale(0.08 -0.08)">
+       <use xlink:href="#Cambria-42"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <!-- A -->
+      <g transform="translate(106.715 121.244931) scale(0.08 -0.08)">
+       <use xlink:href="#Cambria-41"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <!-- B -->
+      <g transform="translate(106.80875 139.120793) scale(0.08 -0.08)">
+       <use xlink:href="#Cambria-42"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 249.7536 10.300966 
+L 249.7536 44.265103 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 182.4768 60.353379 
+L 182.4768 94.317517 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 392.7168 110.405793 
+L 392.7168 144.369931 
+" clip-path="url(#p91f12e2a3f)" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 115.2 161.352 
+L 451.584 161.352 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <!-- 16 ms -->
+    <g style="fill: #222222" transform="translate(253.9584 29.360222) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-36" d="M 2847 4144 
+L 2847 3991 
+Q 2366 3991 1994 3784 
+Q 1622 3578 1376 3178 
+Q 1131 2778 1031 2228 
+L 1063 2216 
+Q 1325 2403 1579 2490 
+Q 1834 2578 2131 2578 
+Q 2484 2578 2732 2423 
+Q 2981 2269 3106 1989 
+Q 3231 1709 3231 1334 
+Q 3231 928 3075 617 
+Q 2919 306 2592 128 
+Q 2266 -50 1788 -50 
+Q 1103 -50 754 375 
+Q 406 800 406 1628 
+Q 406 2184 581 2668 
+Q 756 3153 1078 3514 
+Q 1400 3875 1825 4083 
+Q 2250 4291 2719 4316 
+L 2847 4144 
+z
+M 1916 2250 
+Q 1763 2250 1620 2215 
+Q 1478 2181 1353 2115 
+Q 1228 2050 1109 1950 
+Q 1072 1916 1053 1878 
+Q 1022 1819 1012 1731 
+Q 1003 1644 1003 1438 
+Q 1003 841 1203 528 
+Q 1403 216 1809 216 
+Q 2044 216 2203 297 
+Q 2363 378 2461 520 
+Q 2559 663 2601 855 
+Q 2644 1047 2644 1272 
+Q 2644 1734 2453 1992 
+Q 2263 2250 1916 2250 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-31"/>
+     <use xlink:href="#Cambria-36" transform="translate(55.371094 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(110.742188 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(132.763672 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(215.966797 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- 8 ms -->
+    <g style="fill: #222222" transform="translate(186.6816 79.412636) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-38" d="M 2475 2253 
+L 2481 2213 
+Q 2834 2075 3015 1811 
+Q 3197 1547 3197 1175 
+Q 3197 809 3022 531 
+Q 2847 253 2514 101 
+Q 2181 -50 1738 -50 
+Q 1322 -50 1008 89 
+Q 694 228 520 495 
+Q 347 763 347 1125 
+Q 347 1397 440 1597 
+Q 534 1797 686 1926 
+Q 838 2056 1069 2163 
+L 1063 2203 
+Q 391 2494 391 3200 
+Q 391 3522 567 3775 
+Q 744 4028 1070 4172 
+Q 1397 4316 1794 4316 
+Q 2244 4316 2550 4189 
+Q 2856 4063 3011 3823 
+Q 3166 3584 3166 3250 
+Q 3166 2906 2997 2657 
+Q 2828 2409 2475 2253 
+z
+M 978 3228 
+Q 978 3044 1022 2881 
+Q 1066 2719 1162 2600 
+Q 1259 2481 1414 2411 
+Q 1569 2341 1794 2341 
+Q 2053 2341 2229 2442 
+Q 2406 2544 2492 2739 
+Q 2578 2934 2578 3191 
+Q 2578 3472 2476 3667 
+Q 2375 3863 2197 3956 
+Q 2019 4050 1788 4050 
+Q 1394 4050 1186 3836 
+Q 978 3622 978 3228 
+z
+M 944 1178 
+Q 944 975 991 798 
+Q 1038 622 1139 494 
+Q 1241 366 1400 291 
+Q 1559 216 1788 216 
+Q 2044 216 2226 320 
+Q 2409 425 2504 631 
+Q 2600 838 2600 1119 
+Q 2600 1419 2497 1636 
+Q 2394 1853 2206 1967 
+Q 2019 2081 1772 2081 
+Q 1541 2081 1383 2009 
+Q 1225 1938 1126 1816 
+Q 1028 1694 986 1530 
+Q 944 1366 944 1178 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-38"/>
+     <use xlink:href="#Cambria-20" transform="translate(55.371094 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(77.392578 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(160.595703 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- 33 ms -->
+    <g style="fill: #222222" transform="translate(396.9216 129.46505) scale(0.085 -0.085)">
+     <use xlink:href="#Cambria-33"/>
+     <use xlink:href="#Cambria-33" transform="translate(55.371094 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(110.742188 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(132.763672 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(215.966797 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- split by layers -->
+    <g transform="translate(46.03888 29.34362) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-70" d="M 1150 94 
+L 1150 -566 
+Q 1150 -769 1164 -869 
+Q 1178 -969 1214 -1026 
+Q 1250 -1084 1317 -1121 
+Q 1384 -1159 1534 -1191 
+L 1534 -1344 
+L 259 -1344 
+L 259 -1191 
+Q 372 -1159 442 -1126 
+Q 513 -1094 550 -1030 
+Q 588 -966 600 -856 
+Q 613 -747 613 -566 
+L 613 2116 
+Q 613 2341 606 2436 
+Q 600 2531 581 2593 
+Q 563 2656 527 2697 
+Q 491 2738 430 2766 
+Q 369 2794 228 2822 
+L 228 2988 
+L 963 3016 
+L 1153 3016 
+L 1113 2506 
+L 1159 2494 
+Q 1353 2691 1465 2780 
+Q 1578 2869 1698 2928 
+Q 1819 2988 1930 3013 
+Q 2041 3038 2166 3038 
+Q 2681 3038 2957 2652 
+Q 3234 2266 3234 1522 
+Q 3234 1006 3078 654 
+Q 2922 303 2623 126 
+Q 2325 -50 1913 -50 
+Q 1681 -50 1493 -11 
+Q 1306 28 1150 94 
+z
+M 1150 1125 
+Q 1150 825 1187 662 
+Q 1225 500 1320 398 
+Q 1416 297 1545 247 
+Q 1675 197 1888 197 
+Q 2266 197 2456 511 
+Q 2647 825 2647 1438 
+Q 2647 2663 1931 2663 
+Q 1756 2663 1629 2608 
+Q 1503 2553 1378 2431 
+Q 1253 2309 1201 2195 
+Q 1150 2081 1150 1950 
+L 1150 1125 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-6c" d="M 1138 781 
+Q 1138 513 1163 408 
+Q 1188 303 1258 248 
+Q 1328 194 1488 153 
+L 1488 0 
+L 247 0 
+L 247 153 
+Q 403 194 464 237 
+Q 525 281 551 342 
+Q 578 403 589 508 
+Q 600 613 600 781 
+L 600 3397 
+Q 600 3697 595 3815 
+Q 591 3934 570 4017 
+Q 550 4100 514 4147 
+Q 478 4194 417 4222 
+Q 356 4250 197 4278 
+L 197 4441 
+L 950 4472 
+L 1138 4472 
+L 1138 781 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-62" d="M 1091 2497 
+L 1103 2494 
+Q 1322 2722 1467 2825 
+Q 1613 2928 1767 2983 
+Q 1922 3038 2106 3038 
+Q 2441 3038 2680 2867 
+Q 2919 2697 3048 2356 
+Q 3178 2016 3178 1522 
+Q 3178 1013 3023 661 
+Q 2869 309 2567 129 
+Q 2266 -50 1853 -50 
+Q 1622 -50 1417 -8 
+Q 1213 34 988 141 
+L 769 -50 
+L 553 0 
+L 553 3397 
+Q 553 3697 548 3815 
+Q 544 3934 523 4017 
+Q 503 4100 467 4147 
+Q 431 4194 370 4222 
+Q 309 4250 150 4278 
+L 150 4441 
+L 906 4472 
+L 1091 4472 
+L 1091 2497 
+z
+M 1091 1125 
+Q 1091 884 1112 742 
+Q 1134 600 1186 506 
+Q 1238 413 1336 334 
+Q 1434 256 1556 226 
+Q 1678 197 1828 197 
+Q 2203 197 2397 503 
+Q 2591 809 2591 1422 
+Q 2591 2041 2414 2352 
+Q 2238 2663 1881 2663 
+Q 1703 2663 1578 2608 
+Q 1453 2553 1329 2437 
+Q 1206 2322 1148 2209 
+Q 1091 2097 1091 1953 
+L 1091 1125 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-79" d="M 1625 -256 
+Q 1453 -644 1290 -884 
+Q 1128 -1125 933 -1247 
+Q 738 -1369 469 -1369 
+Q 297 -1369 81 -1328 
+L 81 -709 
+L 359 -709 
+Q 397 -838 453 -888 
+Q 509 -938 616 -938 
+Q 709 -938 782 -902 
+Q 856 -866 936 -778 
+Q 1016 -691 1123 -509 
+Q 1231 -328 1366 -50 
+L 491 2303 
+Q 406 2531 354 2622 
+Q 303 2713 243 2759 
+Q 184 2806 63 2834 
+L 63 2988 
+L 1334 2988 
+L 1334 2834 
+Q 1188 2800 1128 2767 
+Q 1069 2734 1041 2682 
+Q 1013 2631 1013 2550 
+Q 1013 2466 1033 2375 
+Q 1053 2284 1097 2163 
+L 1653 597 
+L 2278 2097 
+Q 2331 2222 2361 2326 
+Q 2391 2431 2391 2522 
+Q 2391 2656 2317 2725 
+Q 2244 2794 2063 2834 
+L 2063 2988 
+L 3231 2988 
+L 3231 2834 
+Q 3109 2809 3043 2757 
+Q 2978 2706 2912 2595 
+Q 2847 2484 2756 2284 
+L 1625 -256 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-61" d="M 2109 447 
+L 2063 459 
+Q 1791 181 1552 65 
+Q 1313 -50 1044 -50 
+Q 806 -50 625 42 
+Q 444 134 347 301 
+Q 250 469 250 688 
+Q 250 1144 701 1392 
+Q 1153 1641 2056 1681 
+L 2056 1884 
+Q 2056 2209 1993 2396 
+Q 1931 2584 1797 2671 
+Q 1663 2759 1438 2759 
+Q 1194 2759 1045 2631 
+Q 897 2503 822 2247 
+L 413 2247 
+L 413 2653 
+Q 713 2809 913 2882 
+Q 1113 2956 1313 2998 
+Q 1513 3041 1719 3041 
+Q 2028 3041 2215 2942 
+Q 2403 2844 2497 2641 
+Q 2591 2438 2591 2028 
+L 2591 941 
+Q 2591 709 2594 614 
+Q 2597 519 2612 437 
+Q 2628 356 2659 307 
+Q 2691 259 2752 225 
+Q 2813 191 2950 153 
+L 2950 0 
+L 2094 0 
+L 2109 447 
+z
+M 2056 1425 
+Q 1422 1419 1106 1256 
+Q 791 1094 791 766 
+Q 791 588 862 484 
+Q 934 381 1043 342 
+Q 1153 303 1303 303 
+Q 1516 303 1689 406 
+Q 1863 509 1959 668 
+Q 2056 828 2056 984 
+L 2056 1425 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-72" d="M 1147 2469 
+L 1191 2459 
+Q 1363 2669 1509 2789 
+Q 1656 2909 1826 2975 
+Q 1997 3041 2213 3041 
+Q 2394 3041 2541 3022 
+L 2541 2303 
+L 2188 2303 
+Q 2113 2472 2028 2548 
+Q 1944 2625 1797 2625 
+Q 1684 2625 1573 2559 
+Q 1463 2494 1359 2369 
+Q 1256 2244 1217 2134 
+Q 1178 2025 1178 1875 
+L 1178 781 
+Q 1178 497 1212 389 
+Q 1247 281 1326 231 
+Q 1406 181 1566 153 
+L 1566 0 
+L 306 0 
+L 306 153 
+Q 425 191 476 219 
+Q 528 247 565 297 
+Q 603 347 622 450 
+Q 641 553 641 772 
+L 641 2134 
+Q 641 2334 634 2456 
+Q 628 2578 590 2651 
+Q 553 2725 476 2761 
+Q 400 2797 259 2822 
+L 259 2984 
+L 991 3016 
+L 1181 3016 
+L 1147 2469 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-73"/>
+     <use xlink:href="#Cambria-70" transform="translate(42.96875 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(98.583984 0)"/>
+     <use xlink:href="#Cambria-69" transform="translate(125.732422 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(153.515625 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(187.353516 0)"/>
+     <use xlink:href="#Cambria-62" transform="translate(209.375 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(264.111328 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(314.501953 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(336.523438 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(363.671875 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(412.5 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(462.890625 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(511.669922 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(553.027344 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- towers (ours) -->
+    <g transform="translate(46.677708 79.410644) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-75" d="M 228 2988 
+L 1119 2988 
+L 1119 1397 
+Q 1119 1031 1147 840 
+Q 1175 650 1231 553 
+Q 1288 456 1391 390 
+Q 1494 325 1675 325 
+Q 1794 325 1903 372 
+Q 2013 419 2147 536 
+Q 2281 653 2339 768 
+Q 2397 884 2397 1038 
+L 2397 2209 
+Q 2397 2388 2387 2478 
+Q 2378 2569 2356 2623 
+Q 2334 2678 2304 2712 
+Q 2275 2747 2220 2775 
+Q 2166 2803 2044 2834 
+L 2044 2988 
+L 2934 2988 
+L 2934 853 
+Q 2934 613 2943 506 
+Q 2953 400 2984 337 
+Q 3016 275 3081 236 
+Q 3147 197 3316 163 
+L 3316 0 
+L 2600 -31 
+L 2409 -31 
+L 2428 481 
+L 2381 494 
+Q 2122 213 1886 81 
+Q 1650 -50 1413 -50 
+Q 1128 -50 943 62 
+Q 759 175 668 398 
+Q 578 622 578 1028 
+L 578 2209 
+Q 578 2472 558 2570 
+Q 538 2669 480 2726 
+Q 422 2784 228 2834 
+L 228 2988 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-74"/>
+     <use xlink:href="#Cambria-6f" transform="translate(33.837891 0)"/>
+     <use xlink:href="#Cambria-77" transform="translate(86.914062 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(164.355469 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(213.134766 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(254.492188 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(297.460938 0)"/>
+     <use xlink:href="#Cambria-28" transform="translate(319.482422 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(357.666016 0)"/>
+     <use xlink:href="#Cambria-75" transform="translate(410.742188 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(465.966797 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(507.324219 0)"/>
+     <use xlink:href="#Cambria-29" transform="translate(550.292969 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- tracks joined -->
+    <g transform="translate(49.687239 124.965761) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-63" d="M 2631 2916 
+L 2631 2263 
+L 2234 2263 
+Q 2181 2466 2103 2583 
+Q 2025 2700 1922 2747 
+Q 1819 2794 1666 2794 
+Q 1447 2794 1278 2653 
+Q 1109 2513 1011 2225 
+Q 913 1938 913 1522 
+Q 913 1256 950 1036 
+Q 988 816 1078 659 
+Q 1169 503 1319 415 
+Q 1469 328 1691 328 
+Q 1906 328 2092 412 
+Q 2278 497 2478 709 
+L 2656 503 
+Q 2497 328 2375 233 
+Q 2253 138 2114 73 
+Q 1975 9 1839 -20 
+Q 1703 -50 1544 -50 
+Q 953 -50 640 342 
+Q 328 734 328 1475 
+Q 328 1938 503 2295 
+Q 678 2653 993 2847 
+Q 1309 3041 1722 3041 
+Q 1978 3041 2195 3011 
+Q 2413 2981 2631 2916 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-6a" d="M 1166 4213 
+L 1166 3606 
+L 594 3606 
+L 594 4213 
+L 1166 4213 
+z
+M 1150 59 
+Q 1150 -378 1059 -640 
+Q 969 -903 745 -1086 
+Q 522 -1269 122 -1384 
+L 16 -1109 
+Q 209 -1034 311 -967 
+Q 413 -900 478 -811 
+Q 544 -722 578 -572 
+Q 613 -422 613 -188 
+L 613 2134 
+Q 613 2378 603 2484 
+Q 594 2591 562 2652 
+Q 531 2713 465 2750 
+Q 400 2788 228 2822 
+L 228 2988 
+L 959 3016 
+L 1150 3016 
+L 1150 59 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-64" d="M 2413 3397 
+Q 2413 3697 2408 3815 
+Q 2403 3934 2383 4017 
+Q 2363 4100 2327 4147 
+Q 2291 4194 2230 4222 
+Q 2169 4250 2009 4278 
+L 2009 4441 
+L 2766 4472 
+L 2950 4472 
+L 2950 853 
+Q 2950 609 2959 504 
+Q 2969 400 3000 337 
+Q 3031 275 3098 236 
+Q 3166 197 3334 163 
+L 3334 0 
+L 2597 -31 
+L 2409 -31 
+L 2447 481 
+L 2400 494 
+Q 2203 284 2058 179 
+Q 1913 75 1748 12 
+Q 1584 -50 1397 -50 
+Q 884 -50 606 339 
+Q 328 728 328 1463 
+Q 328 1975 509 2333 
+Q 691 2691 998 2866 
+Q 1306 3041 1691 3041 
+Q 1897 3041 2065 3008 
+Q 2234 2975 2413 2900 
+L 2413 3397 
+z
+M 2413 1853 
+Q 2413 2097 2391 2244 
+Q 2369 2391 2317 2491 
+Q 2266 2591 2178 2659 
+Q 2091 2728 1986 2759 
+Q 1881 2791 1734 2791 
+Q 1334 2791 1125 2470 
+Q 916 2150 916 1550 
+Q 916 950 1087 637 
+Q 1259 325 1609 325 
+Q 1747 325 1837 348 
+Q 1928 372 2015 423 
+Q 2103 475 2193 565 
+Q 2284 656 2326 731 
+Q 2369 806 2391 903 
+Q 2413 1000 2413 1153 
+L 2413 1853 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-74"/>
+     <use xlink:href="#Cambria-72" transform="translate(33.837891 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(75.195312 0)"/>
+     <use xlink:href="#Cambria-63" transform="translate(124.023438 0)"/>
+     <use xlink:href="#Cambria-6b" transform="translate(168.115234 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(220.556641 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(263.525391 0)"/>
+     <use xlink:href="#Cambria-6a" transform="translate(285.546875 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(312.158203 0)"/>
+     <use xlink:href="#Cambria-69" transform="translate(365.234375 0)"/>
+     <use xlink:href="#Cambria-6e" transform="translate(393.017578 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(448.828125 0)"/>
+     <use xlink:href="#Cambria-64" transform="translate(497.607422 0)"/>
+    </g>
+    <!-- every 2 layers -->
+    <g transform="translate(45.818411 133.931136) scale(0.085 -0.085)">
+     <defs>
+      <path id="Cambria-76" d="M 1334 2988 
+L 1334 2834 
+Q 1191 2800 1131 2769 
+Q 1072 2738 1042 2688 
+Q 1013 2638 1013 2553 
+Q 1013 2469 1033 2376 
+Q 1053 2284 1097 2163 
+L 1641 581 
+L 2278 2097 
+Q 2341 2247 2366 2344 
+Q 2391 2441 2391 2525 
+Q 2391 2656 2320 2725 
+Q 2250 2794 2063 2834 
+L 2063 2988 
+L 3231 2988 
+L 3231 2834 
+Q 3109 2809 3043 2757 
+Q 2978 2706 2912 2595 
+Q 2847 2484 2756 2284 
+L 1703 -31 
+L 1334 -31 
+L 488 2303 
+Q 400 2544 348 2633 
+Q 297 2722 236 2765 
+Q 175 2809 59 2834 
+L 59 2988 
+L 1334 2988 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-65"/>
+     <use xlink:href="#Cambria-76" transform="translate(48.779297 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(99.169922 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(147.949219 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(189.306641 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(239.697266 0)"/>
+     <use xlink:href="#Cambria-32" transform="translate(261.71875 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(317.089844 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(339.111328 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(366.259766 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(415.087891 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(465.478516 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(514.257812 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(555.615234 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- compute -->
+    <g transform="translate(351.50976 34.600793) scale(0.08 -0.08)">
+     <use xlink:href="#Cambria-63"/>
+     <use xlink:href="#Cambria-6f" transform="translate(44.091797 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(97.167969 0)"/>
+     <use xlink:href="#Cambria-70" transform="translate(180.371094 0)"/>
+     <use xlink:href="#Cambria-75" transform="translate(235.986328 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(291.210938 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(325.048828 0)"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- one-way trip -->
+    <g transform="translate(351.50976 51.551612) scale(0.08 -0.08)">
+     <defs>
+      <path id="Cambria-2d" d="M 1788 1403 
+L 338 1403 
+L 338 1888 
+L 1788 1888 
+L 1788 1403 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-6f"/>
+     <use xlink:href="#Cambria-6e" transform="translate(53.076172 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(108.886719 0)"/>
+     <use xlink:href="#Cambria-2d" transform="translate(157.666016 0)"/>
+     <use xlink:href="#Cambria-77" transform="translate(190.869141 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(268.310547 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(317.138672 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(367.529297 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(389.550781 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(423.388672 0)"/>
+     <use xlink:href="#Cambria-69" transform="translate(464.746094 0)"/>
+     <use xlink:href="#Cambria-70" transform="translate(492.529297 0)"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- illustrative: 6 ms of compute -->
+    <g style="fill: #666666" transform="translate(338.0544 65.539677) scale(0.07 -0.07)">
+     <defs>
+      <path id="Cambria-3a" d="M 1156 2822 
+L 1156 2091 
+L 531 2091 
+L 531 2822 
+L 1156 2822 
+z
+M 1156 725 
+L 1156 0 
+L 531 0 
+L 531 725 
+L 1156 725 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cambria-66" d="M 1909 2672 
+L 1163 2672 
+L 1163 781 
+Q 1163 572 1183 465 
+Q 1203 359 1242 304 
+Q 1281 250 1345 217 
+Q 1409 184 1550 153 
+L 1550 0 
+L 272 0 
+L 272 153 
+Q 409 191 468 225 
+Q 528 259 561 312 
+Q 594 366 609 466 
+Q 625 566 625 781 
+L 625 2672 
+L 247 2672 
+L 247 2831 
+Q 366 2850 405 2861 
+Q 444 2872 480 2894 
+Q 516 2916 542 2956 
+Q 569 2997 589 3076 
+Q 609 3156 622 3300 
+Q 650 3641 745 3853 
+Q 841 4066 1023 4216 
+Q 1206 4366 1414 4427 
+Q 1622 4488 1903 4488 
+Q 2150 4488 2322 4453 
+L 2322 3888 
+L 2013 3888 
+Q 1953 4072 1873 4148 
+Q 1794 4225 1650 4225 
+Q 1547 4225 1476 4197 
+Q 1406 4169 1347 4109 
+Q 1288 4050 1245 3950 
+Q 1203 3850 1183 3701 
+Q 1163 3553 1163 3316 
+L 1163 2988 
+L 1909 2988 
+L 1909 2672 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-69"/>
+     <use xlink:href="#Cambria-6c" transform="translate(27.783203 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(54.931641 0)"/>
+     <use xlink:href="#Cambria-75" transform="translate(82.080078 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(137.304688 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(180.273438 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(214.111328 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(255.46875 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(304.296875 0)"/>
+     <use xlink:href="#Cambria-69" transform="translate(338.134766 0)"/>
+     <use xlink:href="#Cambria-76" transform="translate(365.917969 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(416.308594 0)"/>
+     <use xlink:href="#Cambria-3a" transform="translate(465.087891 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(491.455078 0)"/>
+     <use xlink:href="#Cambria-36" transform="translate(513.476562 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(568.847656 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(590.869141 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(674.072266 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(717.041016 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(739.0625 0)"/>
+     <use xlink:href="#Cambria-66" transform="translate(792.138672 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(822.412109 0)"/>
+     <use xlink:href="#Cambria-63" transform="translate(844.433594 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(888.525391 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(941.601562 0)"/>
+     <use xlink:href="#Cambria-70" transform="translate(1024.804688 0)"/>
+     <use xlink:href="#Cambria-75" transform="translate(1080.419922 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(1135.644531 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(1169.482422 0)"/>
+    </g>
+    <!-- per token in all, 5 ms one way -->
+    <g style="fill: #666666" transform="translate(338.0544 72.879177) scale(0.07 -0.07)">
+     <defs>
+      <path id="Cambria-2c" d="M 966 725 
+Q 1009 506 1009 294 
+Q 1009 75 934 -106 
+Q 859 -288 695 -467 
+Q 531 -647 244 -863 
+L 75 -672 
+Q 234 -522 306 -401 
+Q 378 -281 409 -128 
+Q 441 25 441 256 
+Q 441 494 419 725 
+L 966 725 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cambria-70"/>
+     <use xlink:href="#Cambria-65" transform="translate(55.615234 0)"/>
+     <use xlink:href="#Cambria-72" transform="translate(104.394531 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(145.751953 0)"/>
+     <use xlink:href="#Cambria-74" transform="translate(167.773438 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(201.611328 0)"/>
+     <use xlink:href="#Cambria-6b" transform="translate(254.6875 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(307.128906 0)"/>
+     <use xlink:href="#Cambria-6e" transform="translate(355.908203 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(411.71875 0)"/>
+     <use xlink:href="#Cambria-69" transform="translate(433.740234 0)"/>
+     <use xlink:href="#Cambria-6e" transform="translate(461.523438 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(517.333984 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(539.355469 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(588.183594 0)"/>
+     <use xlink:href="#Cambria-6c" transform="translate(615.332031 0)"/>
+     <use xlink:href="#Cambria-2c" transform="translate(642.480469 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(662.988281 0)"/>
+     <use xlink:href="#Cambria-35" transform="translate(685.009766 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(740.380859 0)"/>
+     <use xlink:href="#Cambria-6d" transform="translate(762.402344 0)"/>
+     <use xlink:href="#Cambria-73" transform="translate(845.605469 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(888.574219 0)"/>
+     <use xlink:href="#Cambria-6f" transform="translate(910.595703 0)"/>
+     <use xlink:href="#Cambria-6e" transform="translate(963.671875 0)"/>
+     <use xlink:href="#Cambria-65" transform="translate(1019.482422 0)"/>
+     <use xlink:href="#Cambria-20" transform="translate(1068.261719 0)"/>
+     <use xlink:href="#Cambria-77" transform="translate(1090.283203 0)"/>
+     <use xlink:href="#Cambria-61" transform="translate(1167.724609 0)"/>
+     <use xlink:href="#Cambria-79" transform="translate(1216.552734 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p91f12e2a3f">
+   <rect x="115.2" y="5.832" width="336.384" height="155.52"/>
+  </clipPath>
+ </defs>
+</svg>

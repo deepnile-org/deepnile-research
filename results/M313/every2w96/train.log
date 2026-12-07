@@ -1,0 +1,8 @@
+00:41:11 == M313-every2w96: links into layers [1, 3, 5, 7, 9, 11], 96 numbers, rough world None from step 1; 38.004M; 3000 steps
+00:47:18 step 500: train 3.1083 bits a byte, lr 5.64e-04, rough off, 0.734 s a step
+00:53:24 step 1000: train 2.2033 bits a byte, lr 4.65e-04, rough off, 0.733 s a step
+00:59:29 step 1500: train 1.8871 bits a byte, lr 3.30e-04, rough off, 0.732 s a step
+01:05:37 step 2000: train 1.7431 bits a byte, lr 1.95e-04, rough off, 0.733 s a step
+01:11:43 step 2500: train 1.6580 bits a byte, lr 9.62e-05, rough off, 0.733 s a step
+01:17:49 step 3000: train 1.6185 bits a byte, lr 6.00e-05, rough off, 0.733 s a step
+01:19:26 END every2w96: clean 1.4436 (+0.00%), lose10 1.4580 (+1.00%), late1 1.9013 (+31.71%), gone 1.9830 (+37.36%), lose10all 1.5262 (+5.72%); 38 min

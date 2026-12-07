@@ -1,0 +1,20 @@
+{
+ "arm": "late",
+ "seed": 0,
+ "test_bpc_again": 1.2164,
+ "test_bpc_was": 1.2164,
+ "bpb": {
+  "clean": 1.158,
+  "lose10": 1.1695,
+  "late1": 1.5891,
+  "gone": 1.8981,
+  "lose10all": 1.2178
+ },
+ "against_clean": {
+  "clean": 0.0,
+  "lose10": 0.99,
+  "late1": 37.23,
+  "gone": 63.91,
+  "lose10all": 5.16
+ }
+}

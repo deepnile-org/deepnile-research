@@ -1,0 +1,22 @@
+12:32:14 == M314-recipe seed 1: links into layers [1, 3, 5, 7, 9, 11], 96 numbers, rough world {'p_drop': 0.05, 'p_late': 0.05, 'p_gone': 0.1} all through; 38.004M, MLP 916; 20000 steps of 32 x 512 bytes, dropout 0.1
+12:44:50 step 1000: train 2.9742, valid (first 0.5M) 2.2137 bits a byte, lr 5.97e-04, 0.729 s a step, card peak 3.25 GB
+12:57:26 step 2000: train 1.9894, valid (first 0.5M) 1.7458 bits a byte, lr 5.87e-04, 0.729 s a step, card peak 3.25 GB
+13:09:59 step 3000: train 1.7259, valid (first 0.5M) 1.6177 bits a byte, lr 5.71e-04, 0.728 s a step, card peak 3.25 GB
+13:22:47 step 4000: train 1.6360, valid (first 0.5M) 1.5606 bits a byte, lr 5.48e-04, 0.731 s a step, card peak 3.25 GB
+13:35:31 step 5000: train 1.5777, valid (first 0.5M) 1.5163 bits a byte, lr 5.21e-04, 0.732 s a step, card peak 3.25 GB
+13:48:13 step 6000: train 1.5397, valid (first 0.5M) 1.4855 bits a byte, lr 4.89e-04, 0.733 s a step, card peak 3.25 GB
+14:01:04 step 7000: train 1.5073, valid (first 0.5M) 1.4536 bits a byte, lr 4.53e-04, 0.734 s a step, card peak 3.25 GB
+14:13:43 step 8000: train 1.4745, valid (first 0.5M) 1.4328 bits a byte, lr 4.13e-04, 0.734 s a step, card peak 3.25 GB
+14:26:21 step 9000: train 1.4522, valid (first 0.5M) 1.4087 bits a byte, lr 3.72e-04, 0.734 s a step, card peak 3.25 GB
+14:38:56 step 10000: train 1.4297, valid (first 0.5M) 1.3942 bits a byte, lr 3.30e-04, 0.733 s a step, card peak 3.25 GB
+14:51:32 step 11000: train 1.4099, valid (first 0.5M) 1.3754 bits a byte, lr 2.88e-04, 0.733 s a step, card peak 3.25 GB
+15:04:07 step 12000: train 1.3893, valid (first 0.5M) 1.3572 bits a byte, lr 2.47e-04, 0.733 s a step, card peak 3.25 GB
+15:16:44 step 13000: train 1.3729, valid (first 0.5M) 1.3467 bits a byte, lr 2.07e-04, 0.732 s a step, card peak 3.25 GB
+15:29:17 step 14000: train 1.3592, valid (first 0.5M) 1.3313 bits a byte, lr 1.71e-04, 0.732 s a step, card peak 3.25 GB
+15:41:48 step 15000: train 1.3383, valid (first 0.5M) 1.3213 bits a byte, lr 1.39e-04, 0.731 s a step, card peak 3.25 GB
+15:54:18 step 16000: train 1.3289, valid (first 0.5M) 1.3100 bits a byte, lr 1.12e-04, 0.731 s a step, card peak 3.25 GB
+16:06:48 step 17000: train 1.3129, valid (first 0.5M) 1.3012 bits a byte, lr 8.94e-05, 0.730 s a step, card peak 3.25 GB
+16:19:19 step 18000: train 1.3036, valid (first 0.5M) 1.2978 bits a byte, lr 7.32e-05, 0.730 s a step, card peak 3.25 GB
+16:31:50 step 19000: train 1.2979, valid (first 0.5M) 1.2914 bits a byte, lr 6.33e-05, 0.730 s a step, card peak 3.25 GB
+16:44:19 step 20000: train 1.2955, valid (first 0.5M) 1.2880 bits a byte, lr 6.00e-05, 0.729 s a step, card peak 3.25 GB
+16:52:09 END recipe seed 1: valid 1.2527, test 1.2261 bits a byte; on test's first 512K: clean 1.1664 (+0.00%), lose10 1.1675 (+0.09%), late1 1.1767 (+0.88%), gone 1.2398 (+6.29%), lose10all 1.1715 (+0.44%); 260 min this start

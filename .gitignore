@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+downloads/
+models/
+*.pt
+*.npz
+*.html
+results/*/*/savepoint.pt*
+results/*/*/final.pt

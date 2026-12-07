@@ -1,0 +1,24 @@
+02:19:30 == M304-late: 4 x width 256, 12 layers, 38.012M, links 64 numbers 1 token(s) late; seed 0; 20000 steps of 32 x 512 bytes (3.6 passes), dropout 0.1
+02:32:26 step 1000: train 2.8866, valid (first 0.5M) 2.1795 bits a byte, lr 5.97e-04, 0.755 s a step, card peak 3.28 GB (held 4.63)
+02:45:44 step 2000: train 1.9299, valid (first 0.5M) 1.7176 bits a byte, lr 5.87e-04, 0.765 s a step, card peak 3.28 GB (held 4.63)
+02:59:23 step 3000: train 1.6819, valid (first 0.5M) 1.5999 bits a byte, lr 5.71e-04, 0.775 s a step, card peak 3.28 GB (held 4.63)
+03:12:41 step 4000: train 1.5989, valid (first 0.5M) 1.5405 bits a byte, lr 5.48e-04, 0.775 s a step, card peak 3.28 GB (held 4.63)
+07:50:06 RESUMED from the save point at step 4000
+07:50:06 == M304-late: 4 x width 256, 12 layers, 38.012M, links 64 numbers 1 token(s) late; seed 0; 20000 steps of 32 x 512 bytes (3.6 passes), dropout 0.1
+08:03:07 step 5000: train 1.5480, valid (first 0.5M) 1.5024 bits a byte, lr 5.21e-04, 0.760 s a step, card peak 3.42 GB (held 4.78)
+08:16:01 step 6000: train 1.5052, valid (first 0.5M) 1.4697 bits a byte, lr 4.89e-04, 0.756 s a step, card peak 3.42 GB (held 4.78)
+08:28:58 step 7000: train 1.4709, valid (first 0.5M) 1.4454 bits a byte, lr 4.53e-04, 0.756 s a step, card peak 3.42 GB (held 4.78)
+08:41:50 step 8000: train 1.4439, valid (first 0.5M) 1.4243 bits a byte, lr 4.13e-04, 0.754 s a step, card peak 3.42 GB (held 4.78)
+08:54:37 step 9000: train 1.4233, valid (first 0.5M) 1.3997 bits a byte, lr 3.72e-04, 0.753 s a step, card peak 3.42 GB (held 4.78)
+09:07:25 step 10000: train 1.3977, valid (first 0.5M) 1.3815 bits a byte, lr 3.30e-04, 0.751 s a step, card peak 3.42 GB (held 4.78)
+09:20:21 step 11000: train 1.3781, valid (first 0.5M) 1.3636 bits a byte, lr 2.88e-04, 0.752 s a step, card peak 3.42 GB (held 4.78)
+09:33:12 step 12000: train 1.3587, valid (first 0.5M) 1.3529 bits a byte, lr 2.47e-04, 0.751 s a step, card peak 3.42 GB (held 4.78)
+09:45:59 step 13000: train 1.3410, valid (first 0.5M) 1.3382 bits a byte, lr 2.07e-04, 0.751 s a step, card peak 3.42 GB (held 4.78)
+09:58:40 step 14000: train 1.3245, valid (first 0.5M) 1.3239 bits a byte, lr 1.71e-04, 0.750 s a step, card peak 3.42 GB (held 4.78)
+10:11:22 step 15000: train 1.3096, valid (first 0.5M) 1.3120 bits a byte, lr 1.39e-04, 0.749 s a step, card peak 3.42 GB (held 4.78)
+10:24:03 step 16000: train 1.2948, valid (first 0.5M) 1.3013 bits a byte, lr 1.12e-04, 0.748 s a step, card peak 3.42 GB (held 4.78)
+10:36:45 step 17000: train 1.2808, valid (first 0.5M) 1.2942 bits a byte, lr 8.94e-05, 0.747 s a step, card peak 3.42 GB (held 4.78)
+10:49:26 step 18000: train 1.2714, valid (first 0.5M) 1.2861 bits a byte, lr 7.32e-05, 0.747 s a step, card peak 3.42 GB (held 4.78)
+11:02:07 step 19000: train 1.2645, valid (first 0.5M) 1.2818 bits a byte, lr 6.33e-05, 0.746 s a step, card peak 3.42 GB (held 4.78)
+11:14:48 step 20000: train 1.2556, valid (first 0.5M) 1.2773 bits a byte, lr 6.00e-05, 0.746 s a step, card peak 3.42 GB (held 4.78)
+11:19:26 END late seed 0: valid 1.2423, test 1.2164 bits a byte; 38.012M; 209 min this start

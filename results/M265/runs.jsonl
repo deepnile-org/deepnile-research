@@ -1,0 +1,5 @@
+{"one_way": 0.0, "jitter": 0.0, "same_text": true, "token_ms_median": 4.648, "compute_ms_median": 3.883, "formula_ms": 3.883}
+{"one_way": 5.75, "jitter": 2.0, "same_text": true, "token_ms_median": 13.94, "compute_ms_median": 4.36, "formula_ms": 13.776}
+{"one_way": 10.5, "jitter": 6.0, "same_text": true, "token_ms_median": 24.87, "compute_ms_median": 3.958, "formula_ms": 25.458}
+{"one_way": 5.75, "jitter": 2.0, "same_text": true, "token_ms_median": 13.604, "compute_ms_median": 4.398, "formula_ms": 13.815}
+{"one_way": 10.5, "jitter": 6.0, "same_text": true, "token_ms_median": 25.145, "compute_ms_median": 4.158, "formula_ms": 25.658}
