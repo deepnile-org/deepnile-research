@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these measurements, please cite the paper below."
+title: "DeepNile research: towers"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/deepnile-org/deepnile-research"
+authors:
+  - family-names: "Elrazky"
+    given-names: "Mohamed Taha Mohamed Ahmed"
+    orcid: "https://orcid.org/0009-0007-7019-5121"
+    affiliation: "MT THEMES LTD"
+preferred-citation:
+  type: generic
+  title: "One Token Late: Splitting a Language Model Across Home Computers with One Network Exchange per Token"
+  authors:
+    - family-names: "Elrazky"
+      given-names: "Mohamed Taha Mohamed Ahmed"
+      orcid: "https://orcid.org/0009-0007-7019-5121"
+      affiliation: "MT THEMES LTD"
+  year: 2026
+  month: 12
+  publisher:
+    name: "Zenodo"
+  version: "1"
+  doi: "10.5281/zenodo.24913809"
+  url: "https://doi.org/10.5281/zenodo.24913809"
+  license: CC-BY-4.0

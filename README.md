@@ -3,6 +3,10 @@
 The code and the measurements behind the paper *One Token Late: Splitting a Language Model Across Home Computers with
 One Network Exchange per Token* (Mohamed Taha Mohamed Ahmed Elrazky, MT THEMES LTD (DeepNile), December 2026).
 
+The paper is published on Zenodo: [doi:10.5281/zenodo.24913809](https://doi.org/10.5281/zenodo.24913809) (version 1,
+7 December 2026). [doi:10.5281/zenodo.24913808](https://doi.org/10.5281/zenodo.24913808) always points to its latest
+version.
+
 A language model writes one token at a time, and every token needs the whole model. Split by layers across computers
 in different homes, a token walks from machine to machine and pays the internet's delay at every step. The paper
 studies a model built to be split instead: narrow *towers* of full depth, one per machine, that exchange small *links*
@@ -45,6 +49,23 @@ The scripts find their data and write their results relative to it.
 
 `python paper/towers/build.py` rebuilds the figures, the HTML and the PDFs (the PDFs are printed by Microsoft Edge in
 headless mode).
+
+## Citing
+
+```bibtex
+@misc{elrazky2026onetokenlate,
+  author    = {Elrazky, Mohamed Taha Mohamed Ahmed},
+  title     = {One Token Late: Splitting a Language Model Across Home Computers with One Network Exchange per Token},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1},
+  doi       = {10.5281/zenodo.24913809},
+  url       = {https://doi.org/10.5281/zenodo.24913809}
+}
+```
+
+`CITATION.cff` holds the same, for GitHub's "Cite this repository".
 
 ## Licence
 
