@@ -7,3 +7,5 @@ models/
 *.html
 results/*/*/savepoint.pt*
 results/*/*/final.pt
+weights/
+*.safetensors

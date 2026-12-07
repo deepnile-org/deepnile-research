@@ -1,0 +1,277 @@
+{
+ "record": "https://doi.org/10.5281/zenodo.24914569",
+ "files_url": "https://zenodo.org/records/24914569/files/",
+ "paper": "https://doi.org/10.5281/zenodo.24913809",
+ "files": [
+  {
+   "name": "M259-F-s0-3000",
+   "file": "M259-F-s0-3000.safetensors",
+   "restores_to": "results/M259/F-s0-3000.pt",
+   "bytes": 112368464,
+   "sha256": "9e14f0b403d265e20a659e557bf66402e922d1a5c3745d7d1ec73b9fac711f83",
+   "parameters": 28084224,
+   "paper_rows": "Section 5.2 (four-process test), Appendix B"
+  },
+  {
+   "name": "M304-dense-s0",
+   "file": "M304-dense-s0.safetensors",
+   "restores_to": "results/M304/dense-s0/final.pt",
+   "bytes": 152101416,
+   "sha256": "648b02560f5d27d753f74c0f60834d51a596312dab3b7f1fdc6d11659d5d9af0",
+   "parameters": 38023680,
+   "paper_rows": "Table 2: dense, run 1; Table 3"
+  },
+  {
+   "name": "M304-dense-s1",
+   "file": "M304-dense-s1.safetensors",
+   "restores_to": "results/M304/dense-s1/final.pt",
+   "bytes": 152101416,
+   "sha256": "695669318b22b06ad3e4032b3778ec3917dc4111fe6d73d95fe4a3c54e6c6757",
+   "parameters": 38023680,
+   "paper_rows": "Table 2: dense, run 2"
+  },
+  {
+   "name": "M304-late-s0",
+   "file": "M304-late-s0.safetensors",
+   "restores_to": "results/M304/late-s0/final.pt",
+   "bytes": 152056136,
+   "sha256": "e942c94ff8328474d1207eb17a67571a671a4209d066201ec78140adc851bd6e",
+   "parameters": 38011904,
+   "paper_rows": "Table 2: late, run 1; Tables 3, 4, 5, 7"
+  },
+  {
+   "name": "M304-late-s1",
+   "file": "M304-late-s1.safetensors",
+   "restores_to": "results/M304/late-s1/final.pt",
+   "bytes": 152056136,
+   "sha256": "23f091cd20fbe25144a3b97fa7e463fefe025f739862fd3e7d7f6356824d8b0f",
+   "parameters": 38011904,
+   "paper_rows": "Table 2: late, run 2; Table 7"
+  },
+  {
+   "name": "M304-pt2-s0",
+   "file": "M304-pt2-s0.safetensors",
+   "restores_to": "results/M304/pt2-s0/final.pt",
+   "bytes": 152018464,
+   "sha256": "4957d413eaa7ecbcd1ee0b082d0ec0bcdb9175a802b0cb5bc39fb9fb80ed7637",
+   "parameters": 38002944,
+   "paper_rows": "Table 2: pt2, run 1; Table 3"
+  },
+  {
+   "name": "M304-pt2-s1",
+   "file": "M304-pt2-s1.safetensors",
+   "restores_to": "results/M304/pt2-s1/final.pt",
+   "bytes": 152018464,
+   "sha256": "9c2945786f97d4c7e6663e5819d99ef4842f8360d309e19b71037b4469734da9",
+   "parameters": 38002944,
+   "paper_rows": "Table 2: pt2, run 2"
+  },
+  {
+   "name": "M304-sync-s0",
+   "file": "M304-sync-s0.safetensors",
+   "restores_to": "results/M304/sync-s0/final.pt",
+   "bytes": 152056136,
+   "sha256": "4a92c541505d06be5dc40d9ee6cd297fcef98188578f60f61c58b2bab0bee3e1",
+   "parameters": 38011904,
+   "paper_rows": "Table 2: sync, run 1; Table 3"
+  },
+  {
+   "name": "M304-sync-s1",
+   "file": "M304-sync-s1.safetensors",
+   "restores_to": "results/M304/sync-s1/final.pt",
+   "bytes": 152056136,
+   "sha256": "8dc112b5744a6d19291574e07b5e613cfcf160cb0651f792e28a24646d00d012",
+   "parameters": 38011904,
+   "paper_rows": "Table 2: sync, run 2"
+  },
+  {
+   "name": "M304-nolinks-s0",
+   "file": "M304-nolinks-s0.safetensors",
+   "restores_to": "results/M304/nolinks-s0/final.pt",
+   "bytes": 152021536,
+   "sha256": "bcbfff98cb84c1c3fdd5ab4ccfe9e987e72dfa3a2dd31330b0a1b4f16134a018",
+   "parameters": 38003712,
+   "paper_rows": "Table 2: nolinks; Table 3"
+  },
+  {
+   "name": "M311-base",
+   "file": "M311-base.safetensors",
+   "restores_to": "results/M311/base/final.pt",
+   "bytes": 152056128,
+   "sha256": "7d7d241394076fa7ce6df55af3c5783ee7433e17e73f466acdc8353cd676e12a",
+   "parameters": 38011904,
+   "paper_rows": "Table 6: no faults"
+  },
+  {
+   "name": "M311-chaos",
+   "file": "M311-chaos.safetensors",
+   "restores_to": "results/M311/chaos/final.pt",
+   "bytes": 152056128,
+   "sha256": "7324ce130b5e7cdfbfed1bcc392a8dfff7666af79ee944628b719010ffefd4cb",
+   "parameters": 38011904,
+   "paper_rows": "Table 6: full fault injection"
+  },
+  {
+   "name": "M311-every2",
+   "file": "M311-every2.safetensors",
+   "restores_to": "results/M311/every2/final.pt",
+   "bytes": 152022520,
+   "sha256": "0e49ab755e8be4dcb31282c6adca788a5471aa74c244a4093fbda05aad4a388b",
+   "parameters": 38003712,
+   "paper_rows": "Table 6: links before every second layer (55%)"
+  },
+  {
+   "name": "M311-every2chaos",
+   "file": "M311-every2chaos.safetensors",
+   "restores_to": "results/M311/every2chaos/final.pt",
+   "bytes": 152022520,
+   "sha256": "1530a2d741af3bcbbecaa3144cb2192def0589ac7e3059af25320a5def5fe76b",
+   "parameters": 38003712,
+   "paper_rows": "Table 6: every second layer, full fault injection"
+  },
+  {
+   "name": "M311-msg32",
+   "file": "M311-msg32.safetensors",
+   "restores_to": "results/M311/msg32/final.pt",
+   "bytes": 151990584,
+   "sha256": "886e8211aa6c757d30627ba0a2f0bc3cc56e32a3c8202a052f900ce6329ef336",
+   "parameters": 37995520,
+   "paper_rows": "Table 6: links of 32 numbers (50%)"
+  },
+  {
+   "name": "M313-chaoslate",
+   "file": "M313-chaoslate.safetensors",
+   "restores_to": "results/M313/chaoslate/final.pt",
+   "bytes": 152056136,
+   "sha256": "b02e6d3c2d1ab6582037d8bbb6285db7691949d231d21f1bb85df5a697c7fb94",
+   "parameters": 38011904,
+   "paper_rows": "Table 6: full, in the last 20% of steps only"
+  },
+  {
+   "name": "M313-chaoslight",
+   "file": "M313-chaoslight.safetensors",
+   "restores_to": "results/M313/chaoslight/final.pt",
+   "bytes": 152056136,
+   "sha256": "ad6dabd3db30fb7d872444fd85706393c2b21c0a91f01ed97609906930be40b9",
+   "parameters": 38011904,
+   "paper_rows": "Table 6: mild fault injection"
+  },
+  {
+   "name": "M313-every2w96",
+   "file": "M313-every2w96.safetensors",
+   "restores_to": "results/M313/every2w96/final.pt",
+   "bytes": 152022520,
+   "sha256": "a4903724b16021859a1c248af730bd6331cb7e20c3e2da2348521c4b627278ee",
+   "parameters": 38003712,
+   "paper_rows": "Table 6: links of 96 numbers, every second layer (82%)"
+  },
+  {
+   "name": "M314-recipe-s0",
+   "file": "M314-recipe-s0.safetensors",
+   "restores_to": "results/M314/recipe-s0/final.pt",
+   "bytes": 152022520,
+   "sha256": "b1e9f105ce4d49ad652926f861f6c1ebdec6f837f66cdb9132d070d55329a9a5",
+   "parameters": 38003712,
+   "paper_rows": "Table 7: recipe, run 1; Table 8: 4 x 256; Table 9"
+  },
+  {
+   "name": "M314-recipe-s1",
+   "file": "M314-recipe-s1.safetensors",
+   "restores_to": "results/M314/recipe-s1/final.pt",
+   "bytes": 152022520,
+   "sha256": "eb19d5602567cd565434728dbc9265138d6b46cb36be5729994c3ba278f942a9",
+   "parameters": 38003712,
+   "paper_rows": "Table 7: recipe, run 2; Table 8: 4 x 256; Table 9"
+  },
+  {
+   "name": "M315-t2-s0",
+   "file": "M315-t2-s0.safetensors",
+   "restores_to": "results/M315/t2-s0/final.pt",
+   "bytes": 152022528,
+   "sha256": "279d73173c1529ac486babc61c88ed7766712832f93ba16adf8d482bdb68b3bb",
+   "parameters": 38003712,
+   "paper_rows": "Table 8: 2 x 512, run 1"
+  },
+  {
+   "name": "M315-t2-s1",
+   "file": "M315-t2-s1.safetensors",
+   "restores_to": "results/M315/t2-s1/final.pt",
+   "bytes": 152022528,
+   "sha256": "178acbc6bed657186ad1f1c1ba47c215a46c6182862852ba835bb51cd544f704",
+   "parameters": 38003712,
+   "paper_rows": "Table 8: 2 x 512, run 2"
+  },
+  {
+   "name": "M315-t8-s0",
+   "file": "M315-t8-s0.safetensors",
+   "restores_to": "results/M315/t8-s0/final.pt",
+   "bytes": 152022536,
+   "sha256": "b93a17ce2d914a8335c1fe443899fbef9664c18fa1d9a6c1130ae61b735c80d5",
+   "parameters": 38003712,
+   "paper_rows": "Table 8: 8 x 128, run 1"
+  },
+  {
+   "name": "M315-t8-s1",
+   "file": "M315-t8-s1.safetensors",
+   "restores_to": "results/M315/t8-s1/final.pt",
+   "bytes": 152022536,
+   "sha256": "b1afb8371a6b9334e0a67151be5e206a0292a91b2945864c59763d365661cffa",
+   "parameters": 38003712,
+   "paper_rows": "Table 8: 8 x 128, run 2"
+  },
+  {
+   "name": "M315-t8w-s0",
+   "file": "M315-t8w-s0.safetensors",
+   "restores_to": "results/M315/t8w-s0/final.pt",
+   "bytes": 322911792,
+   "sha256": "588bf31685149ff8c6d95c2c3facf28c3558fe8aa1c66ac38dd8080d9c9809c1",
+   "parameters": 80726016,
+   "paper_rows": "Table 8: 8 x 256, run 1"
+  },
+  {
+   "name": "M315-t8w-s1",
+   "file": "M315-t8w-s1.safetensors",
+   "restores_to": "results/M315/t8w-s1/final.pt",
+   "bytes": 322911792,
+   "sha256": "c14bbf437179fedab8cdf320fc14db581770dd1e38fb0968fa6da0b0904d5a65",
+   "parameters": 80726016,
+   "paper_rows": "Table 8: 8 x 256, run 2"
+  },
+  {
+   "name": "M316-dense-s0",
+   "file": "M316-dense-s0.safetensors",
+   "restores_to": "results/M316/dense-s0/final.pt",
+   "bytes": 322889312,
+   "sha256": "9d60a9c67052a6504ffc05df473ae95c5f723c666ec4a8c350fe708aba0a4ab1",
+   "parameters": 80720640,
+   "paper_rows": "Table 8: dense 80M, run 1"
+  },
+  {
+   "name": "M316-dense-s1",
+   "file": "M316-dense-s1.safetensors",
+   "restores_to": "results/M316/dense-s1/final.pt",
+   "bytes": 322889312,
+   "sha256": "c5cce6576f75378a20e9f0f0aa5dd7fc404d0020558bd8de441cd59a211b6de6",
+   "parameters": 80720640,
+   "paper_rows": "Table 8: dense 80M, run 2"
+  },
+  {
+   "name": "M317-edges-s0",
+   "file": "M317-edges-s0.safetensors",
+   "restores_to": "results/M317/edges-s0/final.pt",
+   "bytes": 151923976,
+   "sha256": "0fd70d50e392401e4cbecf2a1d9e6a3b6e71ff1c174fea535e5717f5edc0b217",
+   "parameters": 37979136,
+   "paper_rows": "Table 9: whole first and last layers, run 1"
+  },
+  {
+   "name": "M317-edges-s1",
+   "file": "M317-edges-s1.safetensors",
+   "restores_to": "results/M317/edges-s1/final.pt",
+   "bytes": 151923976,
+   "sha256": "7038d9f9d0df76c8dbf10f5cdba82130cc2f2c00cf176886a8847ae33e717564",
+   "parameters": 37979136,
+   "paper_rows": "Table 9: whole first and last layers, run 2"
+  }
+ ]
+}
