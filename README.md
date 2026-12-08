@@ -53,8 +53,9 @@ headless mode).
 ## The trained models
 
 Every model in the paper's tables, and the small model of its four-process test, is on Zenodo:
-[doi:10.5281/zenodo.24914569](https://doi.org/10.5281/zenodo.24914569). There are 30 models, 5.2 GB, as safetensors
-in float32, with exactly the numbers the experiments measured. To fetch them:
+[doi:10.5281/zenodo.24914569](https://doi.org/10.5281/zenodo.24914569), and the same files are on Hugging Face:
+[deepnile/one-token-late](https://huggingface.co/deepnile/one-token-late). There are 30 models, 5.2 GB, as
+safetensors in float32, with exactly the numbers the experiments measured. To fetch them:
 
     python weights.py                  # download every model, check its SHA-256, restore it
     python weights.py M304-late-s0     # only the models named
